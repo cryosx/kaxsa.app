@@ -96,4 +96,4 @@ effective date.
 
 ## Contact
 
-[contact email]
+Questions about this policy or your privacy: [kaxsa.contact@gmail.com](mailto:kaxsa.contact@gmail.com)
