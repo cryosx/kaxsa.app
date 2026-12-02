@@ -8,8 +8,8 @@ permalink: /a-home-app/privacy/
 
 *Effective: [date of first release]*
 
-a home app is a home-screen launcher for Android. It has no accounts, no ads, no analytics and no
-servers of its own. Everything it learns about you stays on your phone.
+a home app is a home-screen launcher for Android, published by [your legal name] ("kaxsa", "we").
+It has no accounts, no ads, no analytics and no servers of its own. Everything it learns about you stays on your phone.
 
 ## What stays on your phone
 
