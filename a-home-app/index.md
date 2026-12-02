@@ -11,7 +11,7 @@ time), a news feed from sources you choose, and gestures.
 
 No accounts, no ads, no analytics. What it learns stays on your phone.
 
-Designed by kaxsa and built with the help of AI coding tools. Every change is tested on real
-devices before it ships.
+Designed by kaxsa and built with the help of AI coding tools. Every change is tested before it
+ships.
 
 [Privacy policy](/a-home-app/privacy/)
