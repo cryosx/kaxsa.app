@@ -1,0 +1,7 @@
+# kaxsa.app: the home of kaxsa's apps, one folder per app (each with its privacy policy).
+title: kaxsa
+description: Small, private apps for Android.
+markdown: kramdown
+exclude:
+  - README.md
+  - sync-policies.sh

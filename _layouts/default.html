@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
+  <meta name="description" content="{{ page.description | default: site.description }}">
+  <style>
+    :root { color-scheme: light dark; --ink: #1b1b1f; --muted: #5c5f66; --bg: #fbf8fd; --card: #ffffff; --line: #e3e1e8; --accent: #4a5c92; }
+    @media (prefers-color-scheme: dark) { :root { --ink: #e4e1e6; --muted: #a9abb3; --bg: #121318; --card: #1b1c22; --line: #2e3038; --accent: #b4c4ff; } }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+    header, main, footer { max-width: 720px; margin: 0 auto; padding: 0 22px; }
+    header { padding-top: 32px; }
+    header a { color: var(--ink); text-decoration: none; font-weight: 600; font-size: 20px; }
+    main { padding-top: 8px; padding-bottom: 48px; }
+    h1 { font-size: 34px; line-height: 1.2; margin: 24px 0 8px; }
+    h2 { font-size: 22px; margin: 36px 0 8px; }
+    a { color: var(--accent); }
+    li { margin: 6px 0; }
+    em { color: var(--muted); }
+    .card { background: var(--card); border: 1px solid var(--line); border-radius: 24px; padding: 18px 22px; margin: 14px 0; }
+    footer { color: var(--muted); font-size: 14px; padding-bottom: 32px; border-top: 1px solid var(--line); padding-top: 16px; }
+  </style>
+</head>
+<body>
+  <header><a href="/">{{ site.title }}</a></header>
+  <main>{{ content }}</main>
+  <footer>© kaxsa · <a href="/privacy/">Privacy policies</a></footer>
+</body>
+</html>
