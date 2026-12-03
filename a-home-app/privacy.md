@@ -6,7 +6,7 @@ permalink: /a-home-app/privacy/
 
 # a home app privacy policy
 
-*Effective: December 2, 2026*
+*Effective: December 3, 2026*
 
 a home app is a home-screen launcher for Android, published by Kaxsa, a registered trade name in Hawaii ("kaxsa", "we").
 It has no accounts, no ads, no analytics and no servers of its own. Everything it learns about you stays on your phone.
@@ -19,6 +19,12 @@ It has no accounts, no ads, no analytics and no servers of its own. Everything i
   and hidden sources. These tune the "For you" section and are stored only on the phone.
 - **Calendar (optional):** if you turn on "Show next calendar event", a home app reads your upcoming
   events to show the next one at the top of the feed. Events aren't stored or sent anywhere.
+- **Contacts (optional):** if you turn on Contacts under Settings → App drawer → "Search also
+  finds", a home app looks up contacts whose name matches what you type in the app drawer's search,
+  to show them with call and message buttons. Contacts are read on the phone only; they aren't
+  stored by a home app or sent anywhere.
+- **Web search (optional):** the drawer's "Search the web" row hands what you typed to your browser
+  or search app only when you tap it. Nothing is sent as you type.
 - **Usage access (optional):** if you sort the app drawer by usage, show "Most used" apps, or add the
   Screen time page, a home app reads how long you used each app (and how often you unlocked the
   phone), using Android's Usage access. It's only used to sort the list and draw those totals.
@@ -54,6 +60,8 @@ Uninstalling a home app deletes all of this.
 - **Backup files and automatic backups (optional):** saved only where you choose, with Android's
   file or folder picker. If that folder syncs (for example to Google Drive), that service's
   privacy policy applies.
+  A backup file holds your layout and settings, including your feed's sources, shopping lists
+  and the contacts on your Quick actions tiles. Keep it somewhere you trust.
 
 ## When a home app connects to the internet
 
