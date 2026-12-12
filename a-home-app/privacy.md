@@ -6,7 +6,7 @@ permalink: /a-home-app/privacy/
 
 # a home app privacy policy
 
-*Effective: December 3, 2026*
+*Effective: December 12, 2026*
 
 a home app is a home-screen launcher for Android, published by Kaxsa, a registered trade name in Hawaii ("kaxsa", "we").
 It has no accounts, no ads, no analytics and no servers of its own. Everything it learns about you stays on your phone.
@@ -16,7 +16,9 @@ It has no accounts, no ads, no analytics and no servers of its own. Everything i
 - **Your apps and home screen:** the list of installed apps, your layout, folders, dock and
   settings. a home app reads the app list to show it, and never sends it anywhere.
 - **What the news feed learns:** the stories you open, "More/Less like this", followed interests
-  and hidden sources. These tune the "For you" section and are stored only on the phone.
+  and hidden sources. These tune the "For you" section and are stored only on the phone. The
+  stories you open are also kept as a History list for 30 days, alongside any you save for later;
+  you can remove them or clear the list at any time.
 - **Calendar (optional):** if you turn on "Show next calendar event", a home app reads your upcoming
   events to show the next one at the top of the feed. Events aren't stored or sent anywhere.
 - **Contacts (optional):** if you turn on Contacts under Settings → App drawer → "Search also
@@ -35,17 +37,24 @@ It has no accounts, no ads, no analytics and no servers of its own. Everything i
   or single photos with its photo picker. a home app can see only those folders and photos, and only
   shows them on that page or in its photo viewer. Removing a folder or the chosen photos gives up
   that access.
-- **Notes and shopping lists:** what you write on the Notes and Shopping list pages, the lists, and
-  the items you've added before (to suggest them again). Stored only on the phone and in your backups.
-- **People on Quick actions (optional):** when you add a person, you pick them with Android's
+- **Notes, lists and the other pages' entries:** what you write on the Notes and Shopping list pages,
+  the lists, and the items you've added before (to suggest them again); your countdowns, habits and
+  the days you checked them off, and the cities on World clocks. Stored only on the phone and in your
+  backups.
+- **People on Quick actions and the People page (optional):** when you add a person, you pick them with Android's
   contact picker, which shares only that contact. a home app keeps their name and phone number, and
-  a copy of their contact photo, on the phone so the tile can call or message them. It never reads
+  a copy of their contact photo, on the phone so the tile or card can call or message them. It never reads
   your other contacts. Calling straight from the tile uses Android's phone permission, asked for the
   first time; without it, your phone app opens with the number filled in.
 - **Timers and scenes (optional):** timer tiles ask your clock app to start a timer. Scenes (such as
   Bedtime) turn Do Not Disturb on and off and change the media volume; Do Not Disturb needs Android's
   "Do Not Disturb access", asked for the first time. a home app remembers only what a scene changed,
   so it can put it back.
+- **Routines on the Your area page (optional):** things you enter yourself, such as trash day or
+  rent, and when they repeat. Stored only on the phone and in your backups. If you turn on a
+  reminder, a home app shows a notification at the time you pick (or before sunset at your weather
+  place, worked out on the phone), the day before or the same day, using Android's notification
+  permission, asked for the first time.
 - **Brightness (optional):** the brightness slider on Quick actions changes the screen brightness
   with Android's "Modify system settings" access, asked for the first time you use it.
 
@@ -60,8 +69,8 @@ Uninstalling a home app deletes all of this.
 - **Backup files and automatic backups (optional):** saved only where you choose, with Android's
   file or folder picker. If that folder syncs (for example to Google Drive), that service's
   privacy policy applies.
-  A backup file holds your layout and settings, including your feed's sources, shopping lists
-  and the contacts on your Quick actions tiles. Keep it somewhere you trust.
+  A backup file holds your layout and settings, including your feed's sources, shopping lists,
+  countdowns, habits, and the contacts on your Quick actions tiles and People page. Keep it somewhere you trust.
 
 ## When a home app connects to the internet
 
@@ -70,13 +79,38 @@ a home app only connects to the services you choose for your news feed, and to G
 - **Weather (optional):** you type a place; your phone's built-in geocoding service turns it into
   coordinates. a home app never uses your device location. The coordinates, rounded to about 1 km, are
   sent to MET Norway (api.met.no) for the forecast and the day's sunrise and sunset and, for places in the US, to the US National
-  Weather Service (api.weather.gov) for weather alerts.
+  Weather Service (api.weather.gov) for weather alerts. If you add the "Near you" daily pick, the same
+  rounded coordinates are also sent to Wikipedia's public service to find places near you.
+- **Your area page (optional):** for the same weather place, a home app sends the rounded
+  coordinates to the US Federal Communications Commission (geo.fcc.gov) to find the county and
+  state, to the US Geological Survey (earthquake.usgs.gov) for recent earthquakes nearby, and, on
+  the US coast, uses a list of tide stations built into the app to ask NOAA (tidesandcurrents.noaa.gov)
+  for the nearest station's tide times. Their official websites come from a list of .gov sites built
+  into the app; only when it has none for your city, county or state are the county and state codes
+  and the city's name sent to Wikidata (query.wikidata.org) to look one up. The county and state
+  codes are sent to FEMA (fema.gov) for disaster declarations. The country is sent to Nager.Date (date.nager.at) for public holidays. Links to
+  official sites and vote.gov open in your browser only when you tap them.
+- **Event calendars and events pages (optional):** calendar links and events pages you add on the
+  Your area page, for places you follow such as your library, a museum, a theater or a team, are loaded
+  straight from the site that publishes them, the same way a feed you add is. For an events page,
+  only each event's name, time, place and link are kept, and a page is read only while the site's
+  robots.txt allows apps to read it. Their events are shown on the page and in the feed, and
+  are kept only on your phone. "Add to Calendar" hands an event to your calendar app only when
+  you tap it.
 - **Wikipedia:** the "Wikipedia · Today" section loads the day's featured content and images from
   Wikimedia's public service.
 - **Mastodon:** accounts and hashtags you follow are loaded from that Mastodon server's public feed.
 - **Daily picks (optional):** art of the day from The Metropolitan Museum of Art, the Art Institute
   of Chicago and the Cleveland Museum of Art; the word of the day from Wiktionary; NASA's image of
-  the day; and Wikimedia Commons' media of the day, each loaded from that organization's public service.
+  the day; NASA's latest picture of the whole Earth (its EPIC camera); and Wikimedia Commons' media of the
+  day; a recipe of the day from the Wikibooks Cookbook; places near you from Wikipedia; and a
+  destination of the day from Wikivoyage, each loaded from that organization's public service. The moon phase, the joke, the sudoku, the
+  poem and the book reading of the day are bundled with the app or worked out on your phone, and need
+  no connection.
+- **Books (optional):** the Books page loads Project Gutenberg's list of popular books and, when you
+  search, sends what you type to Project Gutenberg's catalog. A book you open is downloaded from
+  gutenberg.org and kept on your phone, along with your library and your place in each book.
+  Nothing is sent until you open the page, search or open a book.
 - **Feeds you add** (websites, newsletters, YouTube channels): a home app downloads the feed and, for
   stories without a picture, the article's preview image, directly from that site. The site sees
   an ordinary request from your phone's internet connection, like when you visit it in a browser.
