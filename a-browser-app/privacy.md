@@ -1,0 +1,104 @@
+---
+layout: default
+title: a browser app privacy policy
+permalink: /a-browser-app/privacy/
+---
+
+# a browser app privacy policy
+
+*Effective: [date of publishing]*
+
+a browser app is a web browser for Android, published by Kaxsa, a registered trade name in Hawaii ("kaxsa", "we").
+It's built on GeckoView, Firefox's engine, with an ad blocker of our own. It has no accounts, no ads, no analytics and no servers of its own. We never receive what you browse, type or save.
+
+## What stays on your phone
+
+- **Your browsing:** your open tabs and tab groups, with pictures of their pages; your history (kept
+  for 90 days); bookmarks; downloads and their list; and site icons. Clear Browsing Data removes them.
+- **Sites' data:** cookies and the storage sites keep, as in any browser. They let sites keep you
+  signed in. Clear Browsing Data or Clear Site Data removes them.
+- **Private tabs:** their cookies, storage and history are dropped when the last private tab closes.
+  While one is in front, the screen is kept out of screenshots and the recent apps view.
+- **Saved passwords:** sign-ins you choose to save, encrypted with a key kept in your phone's secure
+  hardware. They're never synced or sent anywhere, and opening the list asks for your screen lock.
+- **Your settings:** your choices of search engine, gestures and the like, and choices per site (ad
+  blocking on or off, Desktop Site, autoplay, video controls, the permissions you gave).
+- **The ad blocker:** the filter lists you turn on, your own filters, and the items you hid or let
+  through. It decides on the phone what to block; what you visit isn't sent anywhere to check it.
+- **Learning tools:** the words you save to study and how your reviews went, the words you know,
+  grammar you've met, your glossary, and the reader's history of the text it showed you.
+- **Translations and text in pictures:** pages, and the text under the translation glass, are
+  translated on the phone. Text in pictures is read from the screen on the phone. Neither the text
+  nor the pictures are sent anywhere.
+- **Your phone's autofill service:** as in other apps, when you tap a sign-in field, Android tells
+  the autofill service you chose in your phone's settings (such as Google's) about the field, so it
+  can offer to fill it. That service's privacy policy applies.
+- **Clipboard:** to offer a copied link in the address bar, the browser checks only whether the
+  clipboard holds a link. It reads the clipboard itself only when you tap that suggestion.
+
+Uninstalling a browser app deletes all of this.
+
+## What sites can ask for
+
+- **Location, camera and microphone:** a site gets them only if you allow it, when it asks. Your
+  answer is kept for that site and can be changed or cleared.
+- **Files:** a site gets only the files, photos or videos you pick or take for it.
+- **Notifications** aren't offered to sites.
+
+What a site does with what you give it is up to that site, under its own privacy policy. The same
+goes for extensions you add from addons.mozilla.org, which run with the permissions you approve when
+you add them.
+
+## Backups
+
+If backup is on in your phone's settings, Android may include the browser's data (such as your tabs,
+bookmarks, settings and learning progress) in your phone's backup to your Google account, encrypted
+with your screen lock. Saved passwords can't be read on another phone, since their key never leaves
+the phone. a browser app doesn't receive or see this backup; Google's backup service handles it.
+
+## When a browser app connects to the internet
+
+Besides the sites you visit, the browser connects only to these services, and only for what's
+described:
+
+- **Search engine:** what you search for goes to the engine you choose (DuckDuckGo by default, or
+  Google, Bing, Brave Search, Startpage, Ecosia or Wikipedia), as on that engine's own site.
+- **Search suggestions (optional, on by default):** what you type in the address bar is sent to
+  DuckDuckGo as you type, to suggest searches. Turn off Search Suggestions in the menu to stop it.
+- **Filter lists:** the ad blocker downloads the lists you turn on, once a day, from the projects
+  that publish them (EasyList, uBlock Origin, AdGuard, Fanboy and malware-filter). Only the lists
+  are downloaded; nothing about your browsing is sent.
+- **Site icons:** a page's icon is fetched from the address the page gives for it, without cookies.
+- **Translating pages:** the first time you translate between two languages, the language models
+  are downloaded from Mozilla.
+- **The translation glass and text in pictures:** the first time you use a language, its models are
+  downloaded from Google (ML Kit, through Google Play services). ML Kit also sends Google usage and
+  diagnostic information, such as the device model, the app's name and version, and how its features
+  performed; it doesn't include the text or pictures. For Japanese and Chinese, the text reader's
+  models are downloaded once from Hugging Face. Google's privacy policy applies to Google's part.
+- **Japanese dictionary (optional):** if you download it, JMdict is fetched once from its
+  publisher's site (edrdg.org), and you can update it later.
+- **Wikipedia lookups (optional):** when you tap Look Up in the reader, the word or name is sent to
+  Wikipedia to find its article.
+- **Video chapters:** on a YouTube video, the browser may fetch the video's page from YouTube once,
+  as the site itself would, to show its chapters.
+- **Extensions:** Find Extensions opens addons.mozilla.org. Extensions you add are checked for
+  updates there once a day. Mozilla's privacy policy applies to addons.mozilla.org.
+- **Reading aloud** uses your phone's own text-to-speech service, whose provider's policy applies.
+
+These requests don't include your name, history, passwords or anything else about you, beyond what
+any request from your phone shows (its internet address). Requests to Wikipedia identify the app
+and its website, as Wikipedia asks.
+
+## Children
+
+a browser app isn't directed at children under 13.
+
+## Changes
+
+If this policy changes, the new version will be posted at https://kaxsa.app/a-browser-app/privacy/
+with a new effective date.
+
+## Contact
+
+Questions about this policy or your privacy: [kaxsa.contact@gmail.com](mailto:kaxsa.contact@gmail.com)
