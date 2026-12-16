@@ -9,3 +9,4 @@ permalink: /privacy/
 Each app has its own policy:
 
 - [a home app](/a-home-app/privacy/)
+- [a music app](/a-music-app/privacy/)
