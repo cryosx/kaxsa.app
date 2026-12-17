@@ -6,7 +6,7 @@ permalink: /a-music-app/privacy/
 
 # a music app privacy policy
 
-*Effective: December 16, 2026*
+*Effective: December 17, 2026*
 
 a music app is a music library manager and player for Windows, with a companion app for Android,
 published by Kaxsa, a registered trade name in Hawaii ("kaxsa", "we"). It has no accounts, no ads,
@@ -33,6 +33,28 @@ no analytics, no crash reports and no servers of its own. Your library stays on 
 Uninstalling the app leaves your library folder, backups and music files where they are, so you
 can open them again; delete them yourself if you no longer want them.
 
+## On your Android phone
+
+The Android app is a music player that also works on its own, without a computer.
+
+- **Your music and library:** it reads the audio files in your phone's shared storage (Music,
+  Download and folders you pick) to list and play them, and keeps its library, play history, likes,
+  playlists, queue and settings in the app's own storage on the phone. Songs sent from your
+  computer are saved in your phone's Music folder, in "a music app".
+- **Permissions:** access to music and audio files (to find your music); notifications (for
+  playback controls and to show downloads from your computer); the camera, only while you scan your
+  computer's pairing code; and your local network (to find
+  and talk to your paired computer).
+- **Scanning the pairing code:** the code is read on the phone by Google's ML Kit (part of Google
+  Play services). The camera's pictures aren't kept or sent anywhere, but ML Kit sends Google
+  diagnostic information such as the phone's model, Android version and how well scanning worked;
+  Google's privacy policy applies to that.
+- **Google Play:** the Android app is free and is installed through Google Play, whose own privacy
+  policy applies to the store. The app has no purchases.
+
+Uninstalling the Android app deletes its library from the phone; music files in your Music folder
+stay.
+
 ## Your phone and other computers
 
 - **Phone sync (optional):** you pair your Android phone with the computer by scanning a code. The
@@ -51,10 +73,10 @@ Nothing of this goes through us or anyone else.
 Only when you use a feature that needs it:
 
 - **Identifying albums and showing details:** when you identify an album, search for a release, or
-  look at the details of an identified song, album or artist, the app sends the names, catalog
+  look at the details of an identified song, album or artist (on the computer or the phone), the app sends the names, catalog
   numbers, track lengths or database IDs involved to the public services it looks them up in:
   MusicBrainz and the Cover Art Archive (MetaBrainz Foundation), VocaDB, TouhouDB and UtaiteDB, and
-  Wikipedia and Wikidata (Wikimedia Foundation). Answers are kept on your computer for a while so
+  Wikipedia and Wikidata (Wikimedia Foundation). Answers are kept on the device for a while so
   they aren't asked again.
 - **Covers:** covers you pick are downloaded from the service or web address they come from.
 - **Browsing VGMdb or image search (optional):** the VGMdb and image search windows are web pages
