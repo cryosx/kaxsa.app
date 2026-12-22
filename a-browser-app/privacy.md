@@ -27,7 +27,7 @@ It's built on GeckoView, Firefox's engine, with an ad blocker of our own. It has
   through. It decides on the phone what to block; what you visit isn't sent anywhere to check it.
 - **Learning tools:** the words you save to study and how your reviews went, the words you know,
   grammar you've met, your glossary, and the reader's history of the text it showed you.
-- **The Library:** pages of comics and manga you save, as pictures, with the text read on them, kept
+- **The Library:** pages of comics and manga you save, or add from pictures you pick on your phone, with the text read on them, kept
   by series and chapter. They're copies for your own reading and study on this phone, never shared.
 - **Translations and text in pictures:** pages, and the text under the translation glass, are
   translated on the phone. Text in pictures is read from the screen on the phone. Neither the text
@@ -38,7 +38,8 @@ It's built on GeckoView, Firefox's engine, with an ad blocker of our own. It has
 - **Clipboard:** to offer a copied link in the address bar, the browser checks only whether the
   clipboard holds a link. It reads the clipboard itself only when you tap that suggestion.
 
-Uninstalling a browser app deletes all of this.
+Uninstalling a browser app deletes all of this, except files saved outside it: your downloads, and any
+backup files you made.
 
 ## What sites can ask for
 
@@ -73,8 +74,8 @@ described:
 - **Search engine:** what you search for goes to the engine you choose (DuckDuckGo by default, or
   Google, Bing, Brave Search, Startpage, Ecosia or Wikipedia), as on that engine's own site.
 - **Search suggestions (optional, on by default):** what you type in the address bar is sent to
-  DuckDuckGo as you type, to suggest searches. Turn off Search Suggestions in the menu to stop it.
-- **Filter lists:** the ad blocker downloads the lists you turn on, once a day, from the projects
+  DuckDuckGo as you type, to suggest searches. Turn off Search Suggestions in Settings to stop it.
+- **Filter lists (off until you turn the ad blocker on):** the ad blocker downloads the lists you turn on, once a day, from the projects
   that publish them (EasyList, uBlock Origin, AdGuard, Fanboy and malware-filter). Only the lists
   are downloaded; nothing about your browsing is sent.
 - **Dangerous sites (on by default):** lists of sites known for phishing, malware and scams are
@@ -95,6 +96,9 @@ described:
   text.
 - **Japanese dictionary (optional):** if you download it, JMdict is fetched once from its
   publisher's site (edrdg.org), and you can update it later.
+- **Following a series (optional):** when you follow a Library series, the browser asks that series'
+  own site for its list of chapters when it opens, at most every four hours. Turn it off on the
+  series' page in the Library.
 - **Wikipedia lookups (optional):** when you tap Look Up in the reader, the word or name is sent to
   Wikipedia to find its article.
 - **Video chapters:** on a YouTube video, the browser may fetch the video's page from YouTube once,
