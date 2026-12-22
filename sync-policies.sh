@@ -16,3 +16,4 @@ copy() { # copy <source markdown> <site folder> <title>
 
 copy ../a_home_app/docs/privacy-policy.md a-home-app "a home app privacy policy"
 copy ../a_music_app/docs/privacy-policy.md a-music-app "a music app privacy policy"
+copy ../a_browser_app/docs/privacy-policy.md a-browser-app "a browser app privacy policy"
