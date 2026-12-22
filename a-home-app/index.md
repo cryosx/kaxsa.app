@@ -5,7 +5,7 @@ title: a home app
 
 # a home app
 
-A home-screen launcher for Android 15 and newer, in Material 3 Expressive: pages of apps and
+A home-screen launcher for Android 12 and newer, in Material 3 Expressive: pages of apps and
 widgets, ready-made pages (calendar, weather, shopping list, music, photos, quick actions, screen
 time), a news feed from sources you choose, and gestures.
 
@@ -14,4 +14,4 @@ No accounts, no ads, no analytics. What it learns stays on your phone.
 Designed by kaxsa and built with the help of AI coding tools. Every change is tested before it
 ships.
 
-[Privacy policy](/a-home-app/privacy/)
+[Help & FAQ](/a-home-app/help/) · [Privacy policy](/a-home-app/privacy/) · [Get it on Google Play](https://play.google.com/store/apps/details?id=app.kaxsa.launcher)
