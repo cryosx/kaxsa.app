@@ -27,6 +27,8 @@ It's built on GeckoView, Firefox's engine, with an ad blocker of our own. It has
   through. It decides on the phone what to block; what you visit isn't sent anywhere to check it.
 - **Learning tools:** the words you save to study and how your reviews went, the words you know,
   grammar you've met, your glossary, and the reader's history of the text it showed you.
+- **The Library:** pages of comics and manga you save, as pictures, with the text read on them, kept
+  by series and chapter. They're copies for your own reading and study on this phone, never shared.
 - **Translations and text in pictures:** pages, and the text under the translation glass, are
   translated on the phone. Text in pictures is read from the screen on the phone. Neither the text
   nor the pictures are sent anywhere.
@@ -52,9 +54,16 @@ you add them.
 ## Backups
 
 If backup is on in your phone's settings, Android may include the browser's data (such as your tabs,
-bookmarks, settings and learning progress) in your phone's backup to your Google account, encrypted
-with your screen lock. Saved passwords can't be read on another phone, since their key never leaves
-the phone. a browser app doesn't receive or see this backup; Google's backup service handles it.
+bookmarks, settings, learning progress, and the Library's series with the text read on its pages) in your
+phone's backup to your Google account, encrypted with your screen lock. Left out of it: the pictures
+of pages saved to the Library, which stay on the phone; the browser's cookies, site data and caches;
+and saved passwords, which can't be read on another phone, since their key never leaves the phone.
+a browser app doesn't receive or see this backup; Google's backup service handles it.
+
+You can also save a backup yourself, as a file, from Settings › Privacy › Backup and Restore, by
+hand or automatically into a folder you pick. The file goes only where you put it (your phone, or a
+cloud folder you choose, under that service's policy). It includes saved passwords only if you set a
+backup password, and they're then encrypted with it; without that password they can't be read.
 
 ## When a browser app connects to the internet
 
@@ -68,6 +77,9 @@ described:
 - **Filter lists:** the ad blocker downloads the lists you turn on, once a day, from the projects
   that publish them (EasyList, uBlock Origin, AdGuard, Fanboy and malware-filter). Only the lists
   are downloaded; nothing about your browsing is sent.
+- **Dangerous sites (on by default):** lists of sites known for phishing, malware and scams are
+  downloaded once a day from HaGeZi's project on GitHub. The sites you open are checked against them
+  on the phone; nothing about your browsing is sent.
 - **Site icons:** a page's icon is fetched from the address the page gives for it, without cookies.
 - **Translating pages:** the first time you translate between two languages, the language models
   are downloaded from Mozilla.
@@ -76,6 +88,11 @@ described:
   diagnostic information, such as the device model, the app's name and version, and how its features
   performed; it doesn't include the text or pictures. For Japanese and Chinese, the text reader's
   models are downloaded once from Hugging Face. Google's privacy policy applies to Google's part.
+- **Gemini Nano (on phones that have it):** the reader can translate with Gemini Nano, Google's
+  model built into Android (AICore), which runs on the phone: the text it translates, and the names
+  and notes from your glossary sent with it, aren't sent anywhere. Android downloads the model once
+  per phone. Like ML Kit, it sends Google usage metrics about how the feature performed, not the
+  text.
 - **Japanese dictionary (optional):** if you download it, JMdict is fetched once from its
   publisher's site (edrdg.org), and you can update it later.
 - **Wikipedia lookups (optional):** when you tap Look Up in the reader, the word or name is sent to
@@ -85,6 +102,12 @@ described:
 - **Extensions:** Find Extensions opens addons.mozilla.org. Extensions you add are checked for
   updates there once a day. Mozilla's privacy policy applies to addons.mozilla.org.
 - **Reading aloud** uses your phone's own text-to-speech service, whose provider's policy applies.
+- **Google Translate (optional):** when you choose Google Translate on the reader's text, the text is
+  handed to the Google Translate app on your phone, and from there to Google. Google's privacy
+  policy applies.
+- **a browser app Plus:** buying Plus goes through Google Play, which handles the payment under
+  Google's privacy policy. The browser asks Google Play only whether Plus is owned; we receive no
+  payment details.
 
 These requests don't include your name, history, passwords or anything else about you, beyond what
 any request from your phone shows (its internet address). Requests to Wikipedia identify the app
