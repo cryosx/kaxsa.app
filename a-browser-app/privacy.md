@@ -27,8 +27,9 @@ It's built on GeckoView, Firefox's engine, with an ad blocker of our own. It has
   through. It decides on the phone what to block; what you visit isn't sent anywhere to check it.
 - **Learning tools:** the words you save to study and how your reviews went, the words you know,
   grammar you've met, your glossary, and the reader's history of the text it showed you.
-- **The Library:** pages of comics and manga you save, or add from pictures you pick on your phone, with the text read on them, kept
-  by series and chapter. They're copies for your own reading and study on this phone, never shared.
+- **The Library:** what you read on pages of comics and manga, kept by series and chapter with each
+  page's address, but not the site's pictures; and pages you add from pictures on your phone, with
+  their pictures. They're for your own reading and study on this phone, never shared.
 - **Translations and text in pictures:** pages, and the text under the translation glass, are
   translated on the phone. Text in pictures is read from the screen on the phone. Neither the text
   nor the pictures are sent anywhere.
@@ -57,7 +58,7 @@ you add them.
 If backup is on in your phone's settings, Android may include the browser's data (such as your tabs,
 bookmarks, settings, learning progress, and the Library's series with the text read on its pages) in your
 phone's backup to your Google account, encrypted with your screen lock. Left out of it: the pictures
-of pages saved to the Library, which stay on the phone; the browser's cookies, site data and caches;
+you added to the Library, which stay on the phone; the browser's cookies, site data and caches;
 and saved passwords, which can't be read on another phone, since their key never leaves the phone.
 a browser app doesn't receive or see this backup; Google's backup service handles it.
 
