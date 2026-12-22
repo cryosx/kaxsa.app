@@ -6,7 +6,7 @@ permalink: /a-home-app/privacy/
 
 # a home app privacy policy
 
-*Effective: December 12, 2026*
+*Effective: December 20, 2026*
 
 a home app is a home-screen launcher for Android, published by Kaxsa, a registered trade name in Hawaii ("kaxsa", "we").
 It has no accounts, no ads, no analytics and no servers of its own. Everything it learns about you stays on your phone.
@@ -55,6 +55,10 @@ It has no accounts, no ads, no analytics and no servers of its own. Everything i
   reminder, a home app shows a notification at the time you pick (or before sunset at your weather
   place, worked out on the phone), the day before or the same day, using Android's notification
   permission, asked for the first time.
+- **a music app (optional):** if a music app by kaxsa is installed, the two apps exchange what's
+  playing (its waveform, likes and where it came from), your music library's search results, mixes
+  and covers on the phone, so the Music page and the app drawer's search can show them. Only kaxsa's
+  own apps can read this; it never leaves the phone.
 - **Brightness (optional):** the brightness slider on Quick actions changes the screen brightness
   with Android's "Modify system settings" access, asked for the first time you use it.
 
@@ -85,7 +89,10 @@ a home app only connects to the services you choose for your news feed, and to G
   coordinates to the US Federal Communications Commission (geo.fcc.gov) to find the county and
   state, to the US Geological Survey (earthquake.usgs.gov) for recent earthquakes nearby, and, on
   the US coast, uses a list of tide stations built into the app to ask NOAA (tidesandcurrents.noaa.gov)
-  for the nearest station's tide times. Their official websites come from a list of .gov sites built
+  for the nearest station's tide times and water temperature. The same rounded coordinates go to
+  NOAA's National Water Prediction Service (api.water.noaa.gov) for river levels nearby and to the
+  National Interagency Fire Center (arcgis.com) for active wildfires nearby, and the city's and
+  county's names to Wikidata to find your library system. Their official websites come from a list of .gov sites built
   into the app; only when it has none for your city, county or state are the county and state codes
   and the city's name sent to Wikidata (query.wikidata.org) to look one up. The county and state
   codes are sent to FEMA (fema.gov) for disaster declarations. The country is sent to Nager.Date (date.nager.at) for public holidays. Links to
@@ -104,16 +111,25 @@ a home app only connects to the services you choose for your news feed, and to G
   of Chicago and the Cleveland Museum of Art; the word of the day from Wiktionary; NASA's image of
   the day; NASA's latest picture of the whole Earth (its EPIC camera); and Wikimedia Commons' media of the
   day; a recipe of the day from the Wikibooks Cookbook; places near you from Wikipedia; and a
-  destination of the day from Wikivoyage, each loaded from that organization's public service. The moon phase, the joke, the sudoku, the
+  destination of the day from Wikivoyage, each loaded from that organization's public service. The moon phase, the joke, the puzzles (sudoku, Shadows and Daily Path), the
   poem and the book reading of the day are bundled with the app or worked out on your phone, and need
   no connection.
 - **Books (optional):** the Books page loads Project Gutenberg's list of popular books and, when you
   search, sends what you type to Project Gutenberg's catalog. A book you open is downloaded from
-  gutenberg.org and kept on your phone, along with your library and your place in each book.
-  Nothing is sent until you open the page, search or open a book.
+  gutenberg.org and kept on your phone, along with your library and your place in each book, and
+  so is the book's catalog record (its summary and details). When you double-tap a word in a book to
+  look it up, that word alone is sent to Wiktionary. Reading aloud uses your phone's own
+  text-to-speech, which works on the phone. Nothing is sent until you open the page, search, open a
+  book or look up a word.
 - **Feeds you add** (websites, newsletters, YouTube channels): a home app downloads the feed and, for
   stories without a picture, the article's preview image, directly from that site. The site sees
   an ordinary request from your phone's internet connection, like when you visit it in a browser.
+- **Playing YouTube videos (optional):** when you tap play on a YouTube video in the feed, it plays
+  in YouTube's own embedded player, loaded from youtube-nocookie.com. YouTube receives the request
+  and may set its own cookies; Google's privacy policy applies to the player. Nothing is loaded from
+  YouTube until you tap play. Playing a video uses the YouTube API Services, so YouTube's Terms of
+  Service (https://www.youtube.com/t/terms) apply to it, along with Google's Privacy Policy
+  (https://policies.google.com/privacy).
 - **Bluesky:** posts are loaded from Bluesky's public service, without an account. Bluesky's
   privacy policy applies to what you do there.
 - **Searching for sources (optional):** when you type a name in "Add to your feed", that text is
