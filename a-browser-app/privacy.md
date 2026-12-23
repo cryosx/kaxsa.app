@@ -99,11 +99,12 @@ described:
   (JMdict for Japanese from edrdg.org, CC-CEDICT for Chinese from mdbg.net), and you can update it
   later. Looking words up stays on the phone.
 - **Following a series (optional):** when you follow a Library series, the browser asks that series'
-  own site for its list of chapters when it opens, at most every four hours. Turn it off on the
-  series' page in the Library.
+  own site for its list of chapters when it opens, at most every four hours, and in the background
+  while Notify Me is on for anything you follow. Turn it off on the series' page in the Library.
 - **Feeds (optional):** when you follow a site's feed, the browser asks that site for it when it opens,
-  at most every four hours, or when you refresh. Pictures the feed gives for its posts and chapters are
-  loaded from where the feed says as you look at them, without cookies, and aren't saved. The list of feeds you follow stays on your phone, and
+  at most every four hours, or when you refresh. With Notify Me on for any feed, it also asks in the
+  background, about every four hours, and your phone itself makes the notifications. Pictures the feed gives for its posts and chapters are
+  loaded from where the feed says as you look at them, and a cover or picture for a notification, without cookies, and aren't saved. For a manga series, its cover is found on one of the series' own pages. The list of feeds you follow stays on your phone, and
   in your backups. Remove a feed to stop.
 - **Wikipedia lookups (optional):** when you tap Look Up in the reader, the word or name is sent to
   Wikipedia to find its article.
