@@ -11,7 +11,7 @@ How to use the browser, and answers to common questions. Something missing? Writ
 
 [Getting started](#getting-started) · [Gestures](#gestures) · [Tabs](#tabs) ·
 [Ad blocker](#ad-blocker) · [Translation](#translation) · [Comics](#reading-comics) ·
-[Learning Japanese](#learning-japanese) · [Privacy](#privacy-and-your-data) · [Plus](#a-browser-app-plus)
+[Learning a language](#learning-a-language) · [Privacy](#privacy-and-your-data) · [Plus](#a-browser-app-plus)
 
 ## Getting started
 
@@ -133,8 +133,8 @@ A lens you move over a page. It translates only what's under it, including text 
 Translate Page › Translation Glass. Drag it to move it, and pinch it or drag its corner to resize it.
 
 **How do I change the glass's languages?**
-Tap its label at the top, such as "French → English". For Japanese you can also choose Furigana or
-Romaji there, to see how the text is read instead of what it means.
+Tap its label at the top, such as "French → English". For Japanese, Chinese and Korean you can also choose to see
+how the text is read instead of what it means: Furigana or Romaji, Pinyin, or Romanization.
 
 **Can I see the text in one place?**
 Tap the book button at the top while the glass is out. The reader shows everything under the glass in reading order, and you can
@@ -162,13 +162,23 @@ Tap the languages at the top, such as "JA → EN", and choose the one the comic 
 Tap ⋮ on the card, then Correct the Text. Read Again, in the same menu, lets you crop or clean up the
 picture first.
 
-## Learning Japanese
+## Learning a language
+
+**Which languages can I study?**
+Japanese, Chinese (simplified and traditional) and Korean. The reader breaks each line into words, with
+how they're read, what they mean, their level and notes on the grammar. In other languages it shows the text and its translation.
 
 **How do I see the readings?**
-In the reader, turn on Furigana or Romaji at the top. Words and Grammar break each line down.
+In the reader, turn on Furigana or Romaji for Japanese, Pinyin for Chinese or Romanization for Korean,
+at the top. Words and Grammar break each line down.
 
 **How do I look a word up?**
-Tap it. The first time, the app offers to download its dictionary.
+Tap it. For Japanese and Chinese, the app offers to download its dictionary the first time. The Korean one comes with
+the app and sets itself up the first time you read Korean.
+
+**What do the levels mean?**
+How early learners usually meet a word: JLPT N5 to N1 for Japanese, HSK 1 to 9 for Chinese, and Beginner,
+Intermediate and Advanced for Korean. The JLPT publishes no official word lists, so its levels are a guide.
 
 **How do I save words to study?**
 Open a card's Details in the reader and tap the bookmark beside a word. Menu › Study Words reviews

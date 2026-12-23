@@ -25,7 +25,7 @@ albums, keep files organized, and sync your music to your phone over your own ne
 <div class="card" markdown="1">
 ## a browser app
 A web browser on Firefox's engine, with an ad blocker of its own, tabs and groups made for phones,
-and tools for reading and learning Japanese: translation, readings, a dictionary and flashcards.
+and tools for reading and learning Japanese, Chinese and Korean: translation, readings, dictionaries and flashcards.
 
 [Help & FAQ](/a-browser-app/help/) · [Privacy policy](/a-browser-app/privacy/)
 </div>
