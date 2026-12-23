@@ -27,8 +27,8 @@ In Android's Settings, open Apps › Default apps › Browser app and pick a bro
 Tap the address bar, then the icon at its start. It's also in Settings › Search Engine.
 
 **How do I change what the buttons do?**
-Hold the button at the left or right of the bottom bar, or the tabs button at the top, and pick what it opens. You can
-also swipe up on one to go to the next choice.
+Hold the button at the left or right of the bottom bar, or the tabs button at the top, and pick what it
+does, from Find in Page to History, or Nothing. You can also swipe up on one to go to the next choice.
 
 **How do I bring my bookmarks from another browser?**
 Export them there as a file (Chrome, Firefox and Safari can all do it on a computer). Then open
@@ -40,7 +40,7 @@ Desktop Site and Ask as Chrome help with some sites.
 
 ## Gestures
 
-These work from the start. You can change most of them in Settings › Gestures and Controls.
+These work from the start. You can change them in Settings › Gestures and Controls.
 
 - **Swipe sideways on the bottom bar:** go to the next or previous tab. Keep holding to run through more tabs.
 - **Swipe up on the bottom bar:** show all your tabs.
@@ -50,11 +50,31 @@ These work from the start. You can change most of them in Settings › Gestures 
 - **Pull down at the top of a page:** reload.
 - **Pull up at the bottom of a page:** show all your tabs.
 - **Pull a page past its left or right side:** go back or forward.
+- **Swipe in from the page's top right corner:** show or hide the Top Actions Bar.
+- **Swipe in from the page's bottom right corner:** show or hide the Bottom Actions Bar.
 - **Hold a link or picture:** open it in a new tab, copy it, share it or download it.
 
+**What are the actions bars?**
+Two floating rows of buttons for what you do most, one below your tabs and one above the bottom bar.
+Show either or both. They stay until you close them with their ×, swipe them away, or
+swipe in from their corner again.
+
+**How do I choose what's on an actions bar?**
+Go to Settings › Gestures and Controls › Actions Bars and tap a bar. Tap an action to add it, tap × to take one off, and
+put them in the order you like.
+
+**What are the small arcs in the corners of the page?**
+They mark the corners you can swipe in from. To see them only while you swipe, or never, change Show Corner Hints
+under Page Corners in Settings › Gestures and Controls.
+
+**Can I change what a gesture does, or turn it off?**
+Yes. In Settings › Gestures and Controls, tap a gesture and pick an action, or Nothing. Reset to
+Defaults, on the same page, puts everything back.
+
 **Can I add more?**
-Yes. Swiping down on the bottom bar, swiping up or down on the tab strip, and tapping the very bottom of the screen do nothing until
-you choose something for them.
+Yes. These do nothing until you choose something for them: swiping down on the bottom bar, swiping up or
+down on the tab strip, tapping the very bottom of the screen, swiping in from the page's two left corners,
+and tapping any of its corners.
 
 **The page moves or turns when I only want to look at it.**
 Turn on Menu › Hold Page. You can then pan and zoom without the page reacting. Tap Page Held at the
