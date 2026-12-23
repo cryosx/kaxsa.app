@@ -102,6 +102,8 @@ described:
   series' page in the Library.
 - **Wikipedia lookups (optional):** when you tap Look Up in the reader, the word or name is sent to
   Wikipedia to find its article.
+- **Series lookups (optional):** when you look a series up for your Library, the name you type is sent to
+  Wikidata, a free public database, to find its title and creators.
 - **Video chapters:** on a YouTube video, the browser may fetch the video's page from YouTube once,
   as the site itself would, to show its chapters.
 - **Extensions:** Find Extensions opens addons.mozilla.org. Extensions you add are checked for
@@ -115,8 +117,8 @@ described:
   payment details.
 
 These requests don't include your name, history, passwords or anything else about you, beyond what
-any request from your phone shows (its internet address). Requests to Wikipedia identify the app
-and its website, as Wikipedia asks.
+any request from your phone shows (its internet address). Requests to Wikipedia and Wikidata
+identify the app and its website, as they ask.
 
 ## Children
 
