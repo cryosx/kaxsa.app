@@ -27,5 +27,5 @@ albums, keep files organized, and sync your music to your phone over your own ne
 A web browser on Firefox's engine, with an ad blocker of its own, tabs and groups made for phones,
 and tools for reading and learning Japanese: translation, readings, a dictionary and flashcards.
 
-[Privacy policy](/a-browser-app/privacy/)
+[Help & FAQ](/a-browser-app/help/) · [Privacy policy](/a-browser-app/privacy/)
 </div>
