@@ -6,7 +6,7 @@ permalink: /a-browser-app/privacy/
 
 # a browser app privacy policy
 
-*Effective: December 22, 2026*
+*Effective: December 23, 2026*
 
 a browser app is a web browser for Android, published by Kaxsa, a registered trade name in Hawaii ("kaxsa", "we").
 It's built on GeckoView, Firefox's engine, with an ad blocker of our own. It has no accounts, no ads, no analytics and no servers of its own. We never receive what you browse, type or save.
@@ -19,7 +19,7 @@ It's built on GeckoView, Firefox's engine, with an ad blocker of our own. It has
   signed in. Clear Browsing Data or Clear Site Data removes them.
 - **Private tabs:** their cookies, storage and history are dropped when the last private tab closes.
   While one is in front, the screen is kept out of screenshots and the recent apps view.
-- **Saved passwords:** sign-ins you choose to save, encrypted with a key kept in your phone's secure
+- **Saved passwords:** sign-ins you choose to save or import from a file, encrypted with a key kept in your phone's secure
   hardware. They're never synced or sent anywhere, and opening the list asks for your screen lock.
 - **Your settings:** your choices of search engine, gestures and the like, and choices per site (ad
   blocking on or off, Desktop Site, autoplay, video controls, the permissions you gave).
@@ -90,7 +90,7 @@ described:
   diagnostic information, such as the device model, the app's name and version, and how its features
   performed; it doesn't include the text or pictures. For Japanese and Chinese, the text reader's
   models are downloaded once from Hugging Face. Google's privacy policy applies to Google's part.
-- **Gemini Nano (on phones that have it):** the reader can translate with Gemini Nano, Google's
+- **Gemini Nano (on phones that have it):** the reader can translate, and explain a line's grammar, with Gemini Nano, Google's
   model built into Android (AICore), which runs on the phone: the text it translates, and the names
   and notes from your glossary sent with it, aren't sent anywhere. Android downloads the model once
   per phone. Like ML Kit, it sends Google usage metrics about how the feature performed, not the
