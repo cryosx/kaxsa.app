@@ -11,7 +11,7 @@ How to use the browser, and answers to common questions. Something missing? Writ
 
 [Getting started](#getting-started) · [Gestures](#gestures) · [Tabs](#tabs) ·
 [Ad blocker](#ad-blocker) · [Translation](#translation) · [Comics](#reading-comics) ·
-[Learning a language](#learning-a-language) · [Privacy](#privacy-and-your-data) · [Plus](#a-browser-app-plus)
+[Learning a language](#learning-a-language) · [Following sites](#following-sites) · [Privacy](#privacy-and-your-data) · [Plus](#a-browser-app-plus)
 
 ## Getting started
 
@@ -28,11 +28,19 @@ Tap the address bar, then the icon at its start. It's also in Settings › Searc
 
 **How do I change what the buttons do?**
 Hold the button at the left or right of the bottom bar, or the tabs button at the top, and pick what it
-does, from Find in Page to History, or Nothing. You can also swipe up on one to go to the next choice.
+does. All Actions, at the end of the list, has everything the browser can do, and Nothing. You can also swipe up on a
+button to go to the next choice.
+
+{% include clip.html folder="/a-browser-app/clips/" name="button" alt="Holding the shield button opens its choices. Find in Page is chosen, and the button then opens Find in Page" %}
 
 **How do I bring my bookmarks from another browser?**
 Export them there as a file (Chrome, Firefox and Safari can all do it on a computer). Then open
 Menu › Bookmarks and import that file.
+
+**How do I bring my passwords?**
+Export them as a CSV file from Google Password Manager, Chrome, Firefox, Safari, Bitwarden, 1Password, LastPass or
+KeePass. Then open Settings › Passwords, tap ⋮ and Import Passwords. Delete the file afterward, since anyone
+who opens it can read your passwords. The app offers to do it for you.
 
 **A site looks wrong or doesn't work. What can I try?**
 If the ad blocker is on, turn it off for that site: tap the shield. Then try Menu › Site Settings, where
@@ -42,26 +50,36 @@ Desktop Site and Ask as Chrome help with some sites.
 
 These work from the start. You can change them in Settings › Gestures and Controls.
 
-- **Swipe sideways on the bottom bar:** go to the next or previous tab. Keep holding to run through more tabs.
+**Swipe sideways on the bottom bar** to go to the next or previous tab. Keep holding to run through more tabs.
+
+{% include clip.html folder="/a-browser-app/clips/" name="tabs-swipe" alt="Swiping sideways on the bottom bar slides from one tab to the next and back" %}
+
+**Scroll down a page** and the bars hide, so the page takes the whole screen. Scroll up to bring them back.
+
+{% include clip.html folder="/a-browser-app/clips/" name="whole-screen" alt="Scrolling down hides the bars, and scrolling up brings them back" %}
+
+**Swipe in from the page's top right or bottom right corner** to show or hide an actions bar.
+
+{% include clip.html folder="/a-browser-app/clips/" name="corners" alt="Swiping in from the two right corners shows a floating bar of buttons at the top and at the bottom. Tapping × closes each" %}
+
+More that work from the start:
+
 - **Swipe up on the bottom bar:** show all your tabs.
-- **Scroll down a page:** the bars hide and the page takes the whole screen. Scroll up to bring them back.
 - **Pinch in on a page that isn't zoomed in:** the whole screen stays, even when you scroll up. Pinch in
   again, or tap the small button at the bottom right, to bring the bars back.
 - **Pull down at the top of a page:** reload.
 - **Pull up at the bottom of a page:** show all your tabs.
 - **Pull a page past its left or right side:** go back or forward.
-- **Swipe in from the page's top right corner:** show or hide the Top Actions Bar.
-- **Swipe in from the page's bottom right corner:** show or hide the Bottom Actions Bar.
 - **Hold a link or picture:** open it in a new tab, copy it, share it or download it.
 
 **What are the actions bars?**
 Two floating rows of buttons for what you do most, one below your tabs and one above the bottom bar.
-Show either or both. They stay until you close them with their ×, swipe them away, or
-swipe in from their corner again.
+Show either or both. They stay until you close them with their ×, swipe them toward their edge, or
+swipe in from their corner again. Flick one the other way, toward the middle of the page, and the two bars trade places.
 
 **How do I choose what's on an actions bar?**
 Go to Settings › Gestures and Controls › Actions Bars and tap a bar. Tap an action to add it, tap × to take one off, and
-put them in the order you like.
+drag the handle at the end of a row to change the order.
 
 **What are the small arcs in the corners of the page?**
 They mark the corners you can swipe in from. To see them only while you swipe, or never, change Show Corner Hints
@@ -85,6 +103,8 @@ top to let go.
 **How do I group tabs?**
 In the tab list, hold a tab and drag it onto the middle of another one. You can also hold a tab, let go,
 and choose Add to Group. Each group has a name and a color.
+
+{% include clip.html folder="/a-browser-app/clips/" name="group" alt="A tab is held and dragged onto another one. The new group gets the name To Read" %}
 
 **How do I close a lot of tabs at once?**
 In the tab list, tap Select, then tap the tabs you want. Hold a tab to select every one between it and the
@@ -114,6 +134,8 @@ break sites. The lists that block more are more likely to.
 **How do I hide something myself?**
 Tap the shield, then Hide Something on This Page, and tap what you want gone.
 
+{% include clip.html folder="/a-browser-app/clips/" name="hide" alt="From the shield, Hide Something on This Page is chosen. A banner on the page is tapped, then Hide, and it is gone" %}
+
 **The blocker broke a site.**
 Tap the shield and turn blocking off for that site. To fix only one part, open Blocked on This Page or
 Hidden on This Page and let that part through.
@@ -124,13 +146,21 @@ Hidden on This Page and let that part through.
 Tap the translate button in the address bar, or Menu › Translate Page. Pick the languages and tap
 Translate. Show Original brings the page back.
 
+{% include clip.html folder="/a-browser-app/clips/" name="translate" alt="The translate button is tapped, then Translate, and a French page turns into English" %}
+
 **Is what I read sent anywhere?**
 No, pages are translated on your phone. Each pair of languages downloads once, then works offline. The one exception
 is if you choose Google Translate yourself, which hands that text to Google's app.
 
 **What is the translation glass?**
-A lens you move over a page. It translates only what's under it, including text in pictures. Open it from
-Translate Page › Translation Glass. Drag it to move it, and pinch it or drag its corner to resize it.
+A lens you move over a page. A card shows the text under it with its translation, including text in pictures. Open it from
+Translate Page › Translation Glass. Drag it to move it, and pinch it or drag its corner to resize it. When there are several
+texts under it, step through them with the card's arrows.
+
+{% include clip.html folder="/a-browser-app/clips/" name="glass" alt="The glass is dragged over a French story, and a card shows each paragraph with its English translation" %}
+
+**Can it show the translation on the page itself?**
+Yes. Tap the glass's label at the top and choose On the Page instead of In a Card.
 
 **How do I change the glass's languages?**
 Tap its label at the top, such as "French → English". For Japanese, Chinese and Korean you can also choose to see
@@ -147,9 +177,15 @@ hardest. Check that the From language is right first.
 ## Reading comics
 
 **How do I read a speech bubble?**
-Open the comic's page and tap Menu › Read a Bubble. The page opens as a picture. Tap a bubble to read
-it, with its translation on the card below. For text with no bubble around it, tap Draw Around Text and
+Open the comic's page and tap Menu › Read a Bubble. The page opens as a picture. Tap a bubble, and a card below shows
+its text. Tap Show Translation for what it means. For text with no bubble around it, tap Draw Around Text and
 draw around it.
+
+{% include clip.html folder="/a-browser-app/clips/" name="bubble" alt="Read a Bubble is chosen from the menu. A speech bubble is tapped, and a card shows its Japanese text, how it is read and its translation" %}
+
+**Why is the translation behind a button?**
+So you can try the line yourself first. To always see it, open the reader with the book button, then Reader Settings, and turn off
+Behind a Tap under Translation.
 
 **How do I go to the next page?**
 Use the arrows at the top. They turn the site's own pages. If a site's pages can't be turned that way, close
@@ -159,8 +195,12 @@ the picture and turn the page yourself.
 Tap the languages at the top, such as "JA → EN", and choose the one the comic is in.
 
 **A word was read wrong.**
-Tap ⋮ on the card, then Correct the Text. Read Again, in the same menu, lets you crop or clean up the
+Tap ⋮ on the card, then Correct the Text. You can zoom the picture while you type. Read Again lets you crop or clean up the
 picture first.
+
+**How do I keep a character's name right?**
+Hold the first word of the name on the card, tap its last word, then Add to Glossary. Give it its English spelling, and
+translations use it from then on.
 
 ## Learning a language
 
@@ -169,23 +209,56 @@ Japanese, Chinese (simplified and traditional) and Korean. The reader breaks eac
 how they're read, what they mean, their level and notes on the grammar. In other languages it shows the text and its translation.
 
 **How do I see the readings?**
-In the reader, turn on Furigana or Romaji for Japanese, Pinyin for Chinese or Romanization for Korean,
-at the top. Words and Grammar break each line down.
+In the reader (the book button), turn on Furigana or Romaji for Japanese, Pinyin for Chinese or Romanization for Korean,
+at the top. Turn on Words and Grammar there too, and each card gets Details, which breaks its line down.
 
 **How do I look a word up?**
 Tap it. For Japanese and Chinese, the app offers to download its dictionary the first time. The Korean one comes with
-the app and sets itself up the first time you read Korean.
+the app and sets itself up the first time you read Korean. For a Japanese or Korean verb or adjective, Word Forms shows all its forms, with
+the one on the page marked.
+
+{% include clip.html folder="/a-browser-app/clips/" name="word" alt="The word 来 is tapped and its meanings show. Word Forms then lists every form of 来る, with 来た, the one on the page, lit" %}
+
+**Are there charts for the alphabets?**
+Yes, in Menu › Language Charts: hiragana, katakana, Hangul, tones and pinyin, letters that look alike, particles, endings,
+counters, sound effects and more. What's in the text you're reading is lit. Tap anything to hear it, and Practice quizzes you.
+While you read, they're a tap away: tap the languages at the top, then Japanese Charts.
+
+{% include clip.html folder="/a-browser-app/clips/" name="charts" alt="From the languages at the top, Japanese Charts opens the hiragana chart, with the letters of the bubble being read lit" %}
+
+**Can it explain a line?**
+On phones that have Gemini Nano, tap Explain on a card. It runs on your phone, and it can make mistakes.
+
+**Can it read aloud?**
+Tap the speaker on a card. Reader Settings has slower speeds, other voices, and Shadowing, which reads a line three times with a pause
+after each for you to say it back.
 
 **What do the levels mean?**
 How early learners usually meet a word: JLPT N5 to N1 for Japanese, HSK 1 to 9 for Chinese, and Beginner,
 Intermediate and Advanced for Korean. The JLPT publishes no official word lists, so its levels are a guide.
 
 **How do I save words to study?**
-Open a card's Details in the reader and tap the bookmark beside a word. Menu › Study Words reviews
+Tap the bookmark beside a word in a card's list of words. The glass's card lists them right away. For a comic's card, turn on Words in
+the reader first, then open the card's Details. Menu › Study Words reviews
 your words as flashcards, and brings each one back just before you'd forget it.
+
+{% include clip.html folder="/a-browser-app/clips/" name="study" alt="A review in Study Words: the word in its sentence, then its reading and meaning, then Good, which brings it back in 3 days" %}
 
 **Why did a word lose its reading?**
 The app counts it as one you know. You can take it back in Study Words › Words You Know.
+
+## Following sites
+
+**How do I see what's new on a site?**
+Open the site and go to Menu › Feeds, then tap Follow This Page's Feed. It works on sites that offer a feed. What's
+new shows in Feeds and on the start page.
+
+**Can I follow a manga series?**
+Yes, on official sites that have a feed for each series. Open one of its chapters and tap Follow This Series in Feeds. Chapters
+open on the site itself. Feeds also lists official manga sites to start from.
+
+**Can I get a notification?**
+Yes. Open the site or series in Feeds and turn on Notify Me. Your phone checks about every four hours, sometimes later.
 
 ## Privacy and your data
 
@@ -201,7 +274,7 @@ file. Set a backup password if you want your saved passwords in it too. You can 
 Settings › Clear Browsing Data. For one site only, use Menu › Site Settings › Clear Site Data.
 
 **What does the app send to you?**
-Nothing. See the [privacy policy](/a-browser-app/privacy/).
+Nothing. For what it asks other sites for, see the [privacy policy](/a-browser-app/privacy/).
 
 ## a browser app Plus
 
@@ -210,9 +283,34 @@ More tools for comics: finding every bubble on a page at once, a Library that ke
 series and chapter, adding your own pages from photos, folders and zip or CBZ files, and seeing when a
 series has a new chapter. It's one purchase, not a subscription. The rest of the browser is free.
 
+{% include clip.html folder="/a-browser-app/clips/" name="find-all" alt="Find All Bubbles reads all four bubbles on a page and numbers them in reading order. The wait is cut short in this clip" %}
+
+**How do I save a page to the Library?**
+In Read a Bubble, tap Save Page to Library at the top. Choose its series, chapter and page, then save. Look Up finds the series'
+title in other languages, and who made it.
+
 **Does the Library save the comic's pictures?**
 It keeps pictures only for pages you add from your own files. For a page on a site, it keeps what you read
 and where you were, and opens the page on its site again.
 
 **I got a new phone. Do I have to buy Plus again?**
 No. Sign in to Google Play with the account you bought it with, and Plus unlocks on its own.
+
+<script>
+// Clips play while they're in sight. A tap pauses one. Phones that ask for less motion get controls instead.
+const clips = document.querySelectorAll('video.clip');
+if (matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) {
+  clips.forEach(v => v.controls = true);
+} else {
+  const seen = new IntersectionObserver(list => list.forEach(e => {
+    if (!e.isIntersecting) e.target.pause();
+    else if (!e.target.dataset.paused) e.target.play().catch(() => {});
+  }), { threshold: 0.4 });
+  clips.forEach(v => {
+    v.addEventListener('click', () => {
+      if (v.paused) { delete v.dataset.paused; v.play(); } else { v.dataset.paused = '1'; v.pause(); }
+    });
+    seen.observe(v);
+  });
+}
+</script>
