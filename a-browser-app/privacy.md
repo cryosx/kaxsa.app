@@ -100,6 +100,9 @@ described:
 - **Following a series (optional):** when you follow a Library series, the browser asks that series'
   own site for its list of chapters when it opens, at most every four hours. Turn it off on the
   series' page in the Library.
+- **Feeds (optional):** when you follow a site's feed, the browser asks that site for it when it opens,
+  at most every four hours, or when you refresh. The list of feeds you follow stays on your phone, and
+  in your backups. Remove a feed to stop.
 - **Wikipedia lookups (optional):** when you tap Look Up in the reader, the word or name is sent to
   Wikipedia to find its article.
 - **Series lookups (optional):** when you look a series up for your Library, the name you type is sent to
