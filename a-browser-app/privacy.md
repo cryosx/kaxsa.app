@@ -95,13 +95,15 @@ described:
   and notes from your glossary sent with it, aren't sent anywhere. Android downloads the model once
   per phone. Like ML Kit, it sends Google usage metrics about how the feature performed, not the
   text.
-- **Japanese dictionary (optional):** if you download it, JMdict is fetched once from its
-  publisher's site (edrdg.org), and you can update it later.
+- **Dictionaries (optional):** if you download one, it's fetched once from its publisher's site
+  (JMdict for Japanese from edrdg.org, CC-CEDICT for Chinese from mdbg.net), and you can update it
+  later. Looking words up stays on the phone.
 - **Following a series (optional):** when you follow a Library series, the browser asks that series'
   own site for its list of chapters when it opens, at most every four hours. Turn it off on the
   series' page in the Library.
 - **Feeds (optional):** when you follow a site's feed, the browser asks that site for it when it opens,
-  at most every four hours, or when you refresh. The list of feeds you follow stays on your phone, and
+  at most every four hours, or when you refresh. Pictures the feed gives for its posts and chapters are
+  loaded from where the feed says as you look at them, without cookies, and aren't saved. The list of feeds you follow stays on your phone, and
   in your backups. Remove a feed to stop.
 - **Wikipedia lookups (optional):** when you tap Look Up in the reader, the word or name is sent to
   Wikipedia to find its article.
