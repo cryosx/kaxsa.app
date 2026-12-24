@@ -27,6 +27,9 @@ On a new install, tap Set under Get Set Up on the start page. Or in Android's Se
 **How do I change the search engine?**
 Tap the address bar, then the icon at its start. It's also in Settings › Search Engine.
 
+**Can the start page have a search bar?**
+Yes. Open Settings › Start Page and turn on Search Bar. You can choose the page's other sections there too.
+
 **How do I change what the buttons do?**
 Hold the button at the left or right of the bottom bar, or the tabs button at the top, and pick what it
 does. All Actions, at the end of the list, has everything the browser can do, and Nothing.
@@ -115,9 +118,15 @@ and choose Add to Group. Each group has a name and a color.
 
 {% include clip.html folder="/a-browser-app/clips/" name="group" alt="A tab is held and dragged onto another one. The new group gets the name To Read" %}
 
+**How do I keep a tab open for good?**
+Hold it in the strip or in the tab list, then choose Pin Tab. It shows as just its site's icon in the strip, and Close All, swipes and
+the Close Tab gesture leave it alone. To let it go, hold it and choose Unpin Tab or Close Tab.
+
+{% include clip.html folder="/a-browser-app/clips/" name="pin" alt="A tab in the strip is held and Pin Tab is chosen. The tab becomes its site's icon and stays in the strip" %}
+
 **How do I close a lot of tabs at once?**
-In the tab list, tap Select, then tap the tabs you want. Hold a tab to select every one between it and the
-last one you tapped.
+In the tab list, tap Select at the top, then tap the tabs you want. Hold a tab to select every one between it and the
+last one you tapped. If you've scrolled down, scroll up a little and Select comes back.
 
 **I closed a tab by mistake.**
 Tap Undo in the notice that shows for a few seconds. After that, look in Menu › History.
@@ -128,7 +137,7 @@ stay where they are.
 
 **What do private tabs do?**
 They aren't kept in History, and their cookies go when you close the last one. Open one from
-Menu › New Private Tab. Sites and your internet provider can still see your visit.
+Menu › Private Tab. Sites and your internet provider can still see your visit.
 
 ## Ad blocker
 
@@ -284,9 +293,27 @@ Yes. Open the site or series in Feeds and turn on Notify Me. Your phone checks a
 In Settings › Passwords, encrypted on your phone. Opening them asks for your fingerprint, face or
 screen lock. They aren't synced.
 
+**Can it make a strong password for me?**
+Yes. When you tap the field for a new password, the browser offers one, saves it and fills it in. If it doesn't offer, tap Menu › More for
+This Page › Generate Password.
+
+**Can I use my own password manager?**
+Yes, if it supports this browser. On a page with a sign-in form, tap Menu › Fill In Password to ask the one chosen in Android's settings.
+Each manager decides which browsers it answers, and Google's doesn't answer this one yet.
+
+**Do passkeys work?**
+On Android 14 and later, with password managers that accept this browser. Google Password Manager doesn't yet, so a site's passkey button may do
+nothing with it. Sign in with your password there instead.
+
 **How do I back everything up, or move to a new phone?**
 Settings › Backup and Restore saves your tabs, bookmarks, history, study words and settings in one
-file. Set a backup password if you want your saved passwords in it too. You can also have it back up on its own every day or week.
+file. You can also have it back up on its own every day or week. On the new phone, tap Restore from a File in
+the same place. Saved passwords are included if you encrypt the backup or set a backup password for them.
+
+**Can I encrypt my backups?**
+Yes. Turn on Encrypt Backups in Settings › Backup and Restore. The app makes a recovery code and shows it to you. Save it somewhere other
+than your phone, because it's the only way to open the backup on another phone. On this one, your fingerprint or screen lock is enough. Encrypted
+backups include your saved passwords.
 
 **How do I clear my history or cookies?**
 Settings › Clear Browsing Data. For one site only, use Menu › More for This Page › Site Settings › Clear Site Data.
