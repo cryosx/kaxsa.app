@@ -27,6 +27,9 @@ On a new install, tap Set under Get Set Up on the start page. Or in Android's Se
 **How do I change the search engine?**
 Tap the address bar, then the icon at its start. It's also in Settings › Search Engine.
 
+**Can the start page have a search bar?**
+Yes. Open Settings › Start Page and turn on Search Bar. You can choose the page's other sections there too.
+
 **How do I change what the buttons do?**
 Hold the button at the left or right of the bottom bar, or the tabs button at the top, and pick what it
 does. All Actions, at the end of the list, has everything the browser can do, and Nothing.
@@ -35,7 +38,7 @@ does. All Actions, at the end of the list, has everything the browser can do, an
 
 **Where are Back and Forward?**
 Swipe in from either side of the screen, or use Android's back button, to go back. Both arrows are at the top of the menu. To have them
-beside the address, open Settings › Gestures and Controls › End of the Address and choose Back and Forward.
+beside the address, open Settings › Gestures and Controls › Buttons › End of the Address and choose Back and Forward.
 
 **How do I bring my bookmarks from another browser?**
 Export them there as a file (Chrome, Firefox and Safari can all do it on a computer). Then open
@@ -47,7 +50,7 @@ KeePass. Then open Settings › Passwords, tap ⋮ and Import Passwords. Delete 
 who opens it can read your passwords. The app offers to do it for you.
 
 **A site looks wrong or doesn't work. What can I try?**
-If the ad blocker is on, turn it off for that site in Menu › Ad Blocker. Then try Menu › Site Settings, where
+If the ad blocker is on, turn it off for that site in Menu › Ad Blocker. Then try Menu › More for This Page › Site Settings, where
 Desktop Site and Ask as Chrome help with some sites.
 
 ## Gestures
@@ -69,7 +72,9 @@ More that work from the start:
 - **Hold a link or picture:** open it in a new tab, copy it, share it or download it.
 
 **What else can I turn on?**
-These do nothing until you choose something for them in Settings › Gestures and Controls:
+At the top of Settings › Gestures and Controls, Everything turns on the page's corners, pulling past its sides, the whole screen and
+more, all at once. Simple goes back to the usual browser swipes. To choose only some, open Page, Corners and Edges, or another page under
+Change One by One:
 
 - **Scroll Down › Whole Screen:** the page takes the whole screen as you scroll, status bar and all.
 - **Pinch In › Lock the Whole Screen:** the whole screen stays, even when you scroll up. Pinch in again, or tap the small button at
@@ -79,8 +84,8 @@ These do nothing until you choose something for them in Settings › Gestures an
 - Swiping down on the bottom bar, swiping up or down on the tab strip, and tapping the very bottom of the screen.
 
 **I had the app before version 10. Did my gestures change?**
-No. They stay as they were, the corners and the whole screen included. Reset to Defaults, in Settings › Gestures and Controls, gives you the
-new, simpler ones.
+No. They stay as they were, the corners and the whole screen included. Simple, at the top of Settings › Gestures and Controls, gives you the
+new ones.
 
 **What are the actions bars?**
 Two floating rows of buttons for what you do most, one below your tabs and one above the bottom bar.
@@ -90,19 +95,19 @@ corners. They stay until you close them with their × or swipe them toward their
 {% include clip.html folder="/a-browser-app/clips/" name="corners" alt="With the two right corners set to show them, swiping in from each brings out a floating bar of buttons, one at the top and one at the bottom. Tapping × closes each" %}
 
 **How do I choose what's on an actions bar?**
-Go to Settings › Gestures and Controls › Actions Bars and tap a bar. Tap an action to add it, tap × to take one off, and
+Go to Settings › Gestures and Controls › Buttons and tap a bar. Tap an action to add it, tap × to take one off, and
 drag the handle at the end of a row to change the order.
 
 **What are the small arcs in the corners of the page?**
 They mark the corners you have set to do something. To see them only while you swipe, or never, change Show Corner Hints
-under Page Corners in Settings › Gestures and Controls.
+in Settings › Gestures and Controls › Page, Corners and Edges.
 
 **Can I change what a gesture does, or turn it off?**
-Yes. In Settings › Gestures and Controls, tap a gesture and pick an action, or Nothing. Reset to
-Defaults, on the same page, puts everything back.
+Yes. In Settings › Gestures and Controls, open a page under Change One by One, tap a gesture and pick an action, or Nothing. Reset to
+Defaults, at the end of Gestures and Controls, puts everything back.
 
 **The page moves or turns when I only want to look at it.**
-Turn on Menu › Hold Page. You can then pan and zoom without the page reacting. Tap Page Held at the
+Turn on Menu › More for This Page › Hold Page. You can then pan and zoom without the page reacting. Tap Page Held at the
 top to let go.
 
 ## Tabs
@@ -113,9 +118,15 @@ and choose Add to Group. Each group has a name and a color.
 
 {% include clip.html folder="/a-browser-app/clips/" name="group" alt="A tab is held and dragged onto another one. The new group gets the name To Read" %}
 
+**How do I keep a tab open for good?**
+Hold it in the strip or in the tab list, then choose Pin Tab. It shows as just its site's icon in the strip, and Close All, swipes and
+the Close Tab gesture leave it alone. To let it go, hold it and choose Unpin Tab or Close Tab.
+
+{% include clip.html folder="/a-browser-app/clips/" name="pin" alt="A tab in the strip is held and Pin Tab is chosen. The tab becomes its site's icon and stays in the strip" %}
+
 **How do I close a lot of tabs at once?**
-In the tab list, tap Select, then tap the tabs you want. Hold a tab to select every one between it and the
-last one you tapped.
+In the tab list, tap Select at the top, then tap the tabs you want. Hold a tab to select every one between it and the
+last one you tapped. If you've scrolled down, scroll up a little and Select comes back.
 
 **I closed a tab by mistake.**
 Tap Undo in the notice that shows for a few seconds. After that, look in Menu › History.
@@ -126,12 +137,12 @@ stay where they are.
 
 **What do private tabs do?**
 They aren't kept in History, and their cookies go when you close the last one. Open one from
-Menu › New Private Tab. Sites and your internet provider can still see your visit.
+Menu › Private Tab. Sites and your internet provider can still see your visit.
 
 ## Ad blocker
 
 **How do I turn it on?**
-It's off when you install the app. Tap Turn On under Get Set Up on the start page, or turn it on in Menu › Ad Blocker. It
+It's off when you install the app. Tap Turn On under Get Set Up on the start page, or turn it on in Settings › Ad Blocker. It
 downloads its filter lists the first time.
 
 **I still see ads.**
@@ -183,7 +194,7 @@ Tap the book button at the top while the glass is out. The reader shows everythi
 copy it, share it or have it read aloud.
 
 **Can I read a page's comments?**
-Yes, with Menu › Read Comments. A card shows them one at a time, translated, and the page scrolls along. If it picks the wrong thing,
+Yes, with Menu › Reading and Languages › Read Comments. A card shows them one at a time, translated, and the page scrolls along. If it picks the wrong thing,
 tap Tap a Comment at the top, then one of the comments.
 
 **Some words weren't translated, or the translation is odd.**
@@ -193,7 +204,7 @@ hardest. Check that the From language is right first.
 ## Reading comics
 
 **How do I read a speech bubble?**
-Open the comic's page and tap Menu › Read a Bubble. The page opens as a picture. Tap a bubble, and a card below shows
+Open the comic's page and tap Menu › Reading and Languages › Read a Bubble. The page opens as a picture. Tap a bubble, and a card below shows
 its text. Tap Show Translation for what it means. For text with no bubble around it, tap Draw Around Text and
 draw around it.
 
@@ -236,7 +247,7 @@ the one on the page marked.
 {% include clip.html folder="/a-browser-app/clips/" name="word" alt="The word 来 is tapped and its meanings show. Word Forms then lists every form of 来る, with 来た, the one on the page, lit" %}
 
 **Are there charts for the alphabets?**
-Yes, in Menu › Language Charts: hiragana, katakana, Hangul, tones and pinyin, letters that look alike, particles, endings,
+Yes, in Menu › Reading and Languages › Language Charts: hiragana, katakana, Hangul, tones and pinyin, letters that look alike, particles, endings,
 counters, sound effects and more. What's in the text you're reading is lit. Tap anything to hear it, and Practice quizzes you.
 While you read, they're a tap away: tap the languages at the top, then Japanese Charts.
 
@@ -255,7 +266,7 @@ Intermediate and Advanced for Korean. The JLPT publishes no official word lists,
 
 **How do I save words to study?**
 Tap the bookmark beside a word in a card's list of words. The glass's card lists them right away. For a comic's card, turn on Words in
-the reader first, then open the card's Details. Menu › Study Words reviews
+the reader first, then open the card's Details. Menu › Reading and Languages › Study Words reviews
 your words as flashcards, and brings each one back just before you'd forget it.
 
 {% include clip.html folder="/a-browser-app/clips/" name="study" alt="A review in Study Words: the word in its sentence, then its reading and meaning, then Good, which brings it back in 3 days" %}
@@ -266,7 +277,7 @@ The app counts it as one you know. You can take it back in Study Words › Words
 ## Following sites
 
 **How do I see what's new on a site?**
-Open the site and go to Menu › Feeds, then tap Follow This Page's Feed. It works on sites that offer a feed. What's
+Open the site and go to Menu › Reading and Languages › Feeds, then tap Follow This Page's Feed. It works on sites that offer a feed. What's
 new shows in Feeds and on the start page.
 
 **Can I follow a manga series?**
@@ -282,12 +293,30 @@ Yes. Open the site or series in Feeds and turn on Notify Me. Your phone checks a
 In Settings › Passwords, encrypted on your phone. Opening them asks for your fingerprint, face or
 screen lock. They aren't synced.
 
+**Can it make a strong password for me?**
+Yes. When you tap the field for a new password, the browser offers one, saves it and fills it in. If it doesn't offer, tap Menu › More for
+This Page › Generate Password.
+
+**Can I use my own password manager?**
+Yes, if it supports this browser. On a page with a sign-in form, tap Menu › Fill In Password to ask the one chosen in Android's settings.
+Each manager decides which browsers it answers, and Google's doesn't answer this one yet.
+
+**Do passkeys work?**
+On Android 14 and later, with password managers that accept this browser. Google Password Manager doesn't yet, so a site's passkey button may do
+nothing with it. Sign in with your password there instead.
+
 **How do I back everything up, or move to a new phone?**
 Settings › Backup and Restore saves your tabs, bookmarks, history, study words and settings in one
-file. Set a backup password if you want your saved passwords in it too. You can also have it back up on its own every day or week.
+file. You can also have it back up on its own every day or week. On the new phone, tap Restore from a File in
+the same place. Saved passwords are included if you encrypt the backup or set a backup password for them.
+
+**Can I encrypt my backups?**
+Yes. Turn on Encrypt Backups in Settings › Backup and Restore. The app makes a recovery code and shows it to you. Save it somewhere other
+than your phone, because it's the only way to open the backup on another phone. On this one, your fingerprint or screen lock is enough. Encrypted
+backups include your saved passwords.
 
 **How do I clear my history or cookies?**
-Settings › Clear Browsing Data. For one site only, use Menu › Site Settings › Clear Site Data.
+Settings › Clear Browsing Data. For one site only, use Menu › More for This Page › Site Settings › Clear Site Data.
 
 **What does the app send to you?**
 Nothing. For what it asks other sites for, see the [privacy policy](/a-browser-app/privacy/).
