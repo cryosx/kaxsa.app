@@ -6,7 +6,7 @@ permalink: /a-home-app/privacy/
 
 # a home app privacy policy
 
-*Effective: December 20, 2026*
+*Effective: December 24, 2026*
 
 a home app is a home-screen launcher for Android, published by Kaxsa, a registered trade name in Hawaii ("kaxsa", "we").
 It has no accounts, no ads, no analytics and no servers of its own. Everything it learns about you stays on your phone.
@@ -133,10 +133,14 @@ a home app only connects to the services you choose for your news feed, and to G
 - **Bluesky:** posts are loaded from Bluesky's public service, without an account. Bluesky's
   privacy policy applies to what you do there.
 - **Searching for sources (optional):** when you type a name in "Add to your feed", that text is
-  sent to Bluesky's public service and to mastodon.social to find matching people, feeds and
-  hashtags, and the results' profile pictures are loaded from those services. Opening "Popular
+  sent to Bluesky's public service, to mastodon.social and to Apple's podcast directory
+  (itunes.apple.com) to find matching people, feeds, hashtags and podcasts, and is checked as a
+  YouTube channel and a Pinterest profile name on youtube.com and pinterest.com. The results'
+  pictures are loaded from those services. Opening "Popular
   Bluesky feeds" or "Trending on Mastodon" loads those lists the same way. Nothing is sent until you
   type or open a list.
+- **Podcasts:** a podcast you add is read from its own feed, like any feed. Tapping an episode
+  hands its audio to an app on your phone that plays it; a home app doesn't play or keep it.
 - **Google Play:** purchases of a home app Pro are handled by Google Play. a home app gets only whether you
   own Pro, and never sees your payment details. Google's privacy policy applies.
 
