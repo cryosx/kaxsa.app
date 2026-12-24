@@ -17,25 +17,29 @@ How to use the browser, and answers to common questions. Something missing? Writ
 
 **Where is everything?**
 The address bar and the menu (⋮) are at the bottom, in reach of your thumb. Your tabs are in a strip
-at the top, with a button at its end that shows how many you have. Hold any button that's only an icon to
+at the top, with a button at its end that shows how many you have. The button at the bottom left opens a new
+tab. Bookmarks, History and Downloads are at the top of the menu. Hold any button that's only an icon to
 see its name.
 
 **How do I make it my default browser?**
-In Android's Settings, open Apps › Default apps › Browser app and pick a browser app.
+On a new install, tap Set under Get Set Up on the start page. Or in Android's Settings, open Apps › Default apps › Browser app and pick a browser app.
 
 **How do I change the search engine?**
 Tap the address bar, then the icon at its start. It's also in Settings › Search Engine.
 
 **How do I change what the buttons do?**
 Hold the button at the left or right of the bottom bar, or the tabs button at the top, and pick what it
-does. All Actions, at the end of the list, has everything the browser can do, and Nothing. You can also swipe up on a
-button to go to the next choice.
+does. All Actions, at the end of the list, has everything the browser can do, and Nothing.
 
-{% include clip.html folder="/a-browser-app/clips/" name="button" alt="Holding the shield button opens its choices. Find in Page is chosen, and the button then opens Find in Page" %}
+{% include clip.html folder="/a-browser-app/clips/" name="button" alt="Holding the New Tab button opens its choices. Find in Page is chosen, and the button then opens Find in Page" %}
+
+**Where are Back and Forward?**
+Swipe in from either side of the screen, or use Android's back button, to go back. Both arrows are at the top of the menu. To have them
+beside the address, open Settings › Gestures and Controls › End of the Address and choose Back and Forward.
 
 **How do I bring my bookmarks from another browser?**
 Export them there as a file (Chrome, Firefox and Safari can all do it on a computer). Then open
-Menu › Bookmarks and import that file.
+Menu › Bookmarks and import that file, or tap Import on the start page of a new install.
 
 **How do I bring my passwords?**
 Export them as a CSV file from Google Password Manager, Chrome, Firefox, Safari, Bitwarden, 1Password, LastPass or
@@ -43,7 +47,7 @@ KeePass. Then open Settings › Passwords, tap ⋮ and Import Passwords. Delete 
 who opens it can read your passwords. The app offers to do it for you.
 
 **A site looks wrong or doesn't work. What can I try?**
-If the ad blocker is on, turn it off for that site: tap the shield. Then try Menu › Site Settings, where
+If the ad blocker is on, turn it off for that site in Menu › Ad Blocker. Then try Menu › Site Settings, where
 Desktop Site and Ask as Chrome help with some sites.
 
 ## Gestures
@@ -54,45 +58,48 @@ These work from the start. You can change them in Settings › Gestures and Cont
 
 {% include clip.html folder="/a-browser-app/clips/" name="tabs-swipe" alt="Swiping sideways on the bottom bar slides from one tab to the next and back" %}
 
-**Scroll down a page** and the bars hide, so the page takes the whole screen. Scroll up to bring them back.
+**Scroll down a page** and the bars hide, to give the page more room. Scroll up to bring them back.
 
 {% include clip.html folder="/a-browser-app/clips/" name="whole-screen" alt="Scrolling down hides the bars, and scrolling up brings them back" %}
-
-**Swipe in from the page's top right or bottom right corner** to show or hide an actions bar.
-
-{% include clip.html folder="/a-browser-app/clips/" name="corners" alt="Swiping in from the two right corners shows a floating bar of buttons at the top and at the bottom. Tapping × closes each" %}
 
 More that work from the start:
 
 - **Swipe up on the bottom bar:** show all your tabs.
-- **Pinch in on a page that isn't zoomed in:** the whole screen stays, even when you scroll up. Pinch in
-  again, or tap the small button at the bottom right, to bring the bars back.
 - **Pull down at the top of a page:** reload.
-- **Pull up at the bottom of a page:** show all your tabs.
-- **Pull a page past its left or right side:** go back or forward.
 - **Hold a link or picture:** open it in a new tab, copy it, share it or download it.
+
+**What else can I turn on?**
+These do nothing until you choose something for them in Settings › Gestures and Controls:
+
+- **Scroll Down › Whole Screen:** the page takes the whole screen as you scroll, status bar and all.
+- **Pinch In › Lock the Whole Screen:** the whole screen stays, even when you scroll up. Pinch in again, or tap the small button at
+  the bottom right, to bring the bars back.
+- **Pull Past the Bottom, the Left Side or the Right Side:** show your tabs, or go back and forward.
+- **Page Corners:** swipe in from a corner of the page, or tap it.
+- Swiping down on the bottom bar, swiping up or down on the tab strip, and tapping the very bottom of the screen.
+
+**I had the app before version 10. Did my gestures change?**
+No. They stay as they were, the corners and the whole screen included. Reset to Defaults, in Settings › Gestures and Controls, gives you the
+new, simpler ones.
 
 **What are the actions bars?**
 Two floating rows of buttons for what you do most, one below your tabs and one above the bottom bar.
-Show either or both. They stay until you close them with their ×, swipe them toward their edge, or
-swipe in from their corner again. Flick one the other way, toward the middle of the page, and the two bars trade places.
+To show them, set a gesture or a button to Top Actions Bar or Bottom Actions Bar, such as swiping in from one of the page's
+corners. They stay until you close them with their × or swipe them toward their edge. Flick one the other way, toward the middle of the page, and the two bars trade places.
+
+{% include clip.html folder="/a-browser-app/clips/" name="corners" alt="With the two right corners set to show them, swiping in from each brings out a floating bar of buttons, one at the top and one at the bottom. Tapping × closes each" %}
 
 **How do I choose what's on an actions bar?**
 Go to Settings › Gestures and Controls › Actions Bars and tap a bar. Tap an action to add it, tap × to take one off, and
 drag the handle at the end of a row to change the order.
 
 **What are the small arcs in the corners of the page?**
-They mark the corners you can swipe in from. To see them only while you swipe, or never, change Show Corner Hints
+They mark the corners you have set to do something. To see them only while you swipe, or never, change Show Corner Hints
 under Page Corners in Settings › Gestures and Controls.
 
 **Can I change what a gesture does, or turn it off?**
 Yes. In Settings › Gestures and Controls, tap a gesture and pick an action, or Nothing. Reset to
 Defaults, on the same page, puts everything back.
-
-**Can I add more?**
-Yes. These do nothing until you choose something for them: swiping down on the bottom bar, swiping up or
-down on the tab strip, tapping the very bottom of the screen, swiping in from the page's two left corners,
-and tapping any of its corners.
 
 **The page moves or turns when I only want to look at it.**
 Turn on Menu › Hold Page. You can then pan and zoom without the page reacting. Tap Page Held at the
@@ -124,20 +131,20 @@ Menu › New Private Tab. Sites and your internet provider can still see your vi
 ## Ad blocker
 
 **How do I turn it on?**
-It's off when you install the app. Turn it on in Settings › Privacy › Ad Blocker, or tap the shield. It
+It's off when you install the app. Tap Turn On under Get Set Up on the start page, or turn it on in Menu › Ad Blocker. It
 downloads its filter lists the first time.
 
 **I still see ads.**
-Tap the shield and turn on more filter lists. Only EasyList is on at first, because it's the least likely to
+Open Menu › Ad Blocker and turn on more filter lists. Only EasyList is on at first, because it's the least likely to
 break sites. The lists that block more are more likely to.
 
 **How do I hide something myself?**
-Tap the shield, then Hide Something on This Page, and tap what you want gone.
+Open Menu › Ad Blocker, tap Hide Something on This Page, and tap what you want gone.
 
-{% include clip.html folder="/a-browser-app/clips/" name="hide" alt="From the shield, Hide Something on This Page is chosen. A banner on the page is tapped, then Hide, and it is gone" %}
+{% include clip.html folder="/a-browser-app/clips/" name="hide" alt="In the ad blocker, opened from the menu, Hide Something on This Page is chosen. A banner on the page is tapped, then Hide, and it is gone" %}
 
 **The blocker broke a site.**
-Tap the shield and turn blocking off for that site. To fix only one part, open Blocked on This Page or
+Open Menu › Ad Blocker and turn blocking off for that site. To fix only one part, open Blocked on This Page or
 Hidden on This Page and let that part through.
 
 ## Translation
@@ -151,6 +158,11 @@ Translate. Show Original brings the page back.
 **Is what I read sent anywhere?**
 No, pages are translated on your phone. Each pair of languages downloads once, then works offline. The one exception
 is if you choose Google Translate yourself, which hands that text to Google's app.
+
+**Can I use Google Translate instead?**
+Yes, if its app is on your phone. While you use the glass or read a comic, tap the Google Translate button on a card. It opens with the text of
+the whole page. Copy the translation there and come back, and the cards fill in. Nothing goes to Google unless you tap it, and Reader
+Settings has a switch that removes the button.
 
 **What is the translation glass?**
 A lens you move over a page. A card shows the text under it with its translation, including text in pictures. Open it from
@@ -169,6 +181,10 @@ how the text is read instead of what it means: Furigana or Romaji, Pinyin, or Ro
 **Can I see the text in one place?**
 Tap the book button at the top while the glass is out. The reader shows everything under the glass in reading order, and you can
 copy it, share it or have it read aloud.
+
+**Can I read a page's comments?**
+Yes, with Menu › Read Comments. A card shows them one at a time, translated, and the page scrolls along. If it picks the wrong thing,
+tap Tap a Comment at the top, then one of the comments.
 
 **Some words weren't translated, or the translation is odd.**
 Translating on the phone is less accurate than big online services, and names and rare words are the
