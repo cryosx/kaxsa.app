@@ -6,7 +6,7 @@ permalink: /a-browser-app/privacy/
 
 # a browser app privacy policy
 
-*Effective: December 23, 2026*
+*Effective: December 24, 2026*
 
 a browser app is a web browser for Android, published by Kaxsa, a registered trade name in Hawaii ("kaxsa", "we").
 It's built on GeckoView, Firefox's engine, with an ad blocker of our own. It has no accounts, no ads, no analytics and no servers of its own. We never receive what you browse, type or save.
@@ -19,8 +19,9 @@ It's built on GeckoView, Firefox's engine, with an ad blocker of our own. It has
   signed in. Clear Browsing Data or Clear Site Data removes them.
 - **Private tabs:** their cookies, storage and history are dropped when the last private tab closes.
   While one is in front, the screen is kept out of screenshots and the recent apps view.
-- **Saved passwords:** sign-ins you choose to save or import from a file, encrypted with a key kept in your phone's secure
+- **Saved passwords:** sign-ins you choose to save, import from a file or have the browser make a password for, encrypted with a key kept in your phone's secure
   hardware. They're never synced or sent anywhere, and opening the list asks for your screen lock.
+- **Passkeys:** kept by your phone's password manager, not by the browser, which only passes a site's request to it.
 - **Your settings:** your choices of search engine, gestures and the like, and choices per site (ad
   blocking on or off, Desktop Site, autoplay, video controls, the permissions you gave).
 - **The ad blocker:** the filter lists you turn on, your own filters, and the items you hid or let
@@ -64,8 +65,11 @@ a browser app doesn't receive or see this backup; Google's backup service handle
 
 You can also save a backup yourself, as a file, from Settings › Privacy › Backup and Restore, by
 hand or automatically into a folder you pick. The file goes only where you put it (your phone, or a
-cloud folder you choose, under that service's policy). It includes saved passwords only if you set a
-backup password, and they're then encrypted with it; without that password they can't be read.
+cloud folder you choose, under that service's policy). You can have the
+whole file encrypted: it then includes your saved passwords, and opens only with a recovery code the
+app makes, which stays on your phone and wherever you save it. Unencrypted, the file can be read by
+anyone who has it, and includes saved passwords only if you set a backup password for them, which
+they're then encrypted with.
 
 ## When a browser app connects to the internet
 
