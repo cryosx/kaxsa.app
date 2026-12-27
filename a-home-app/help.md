@@ -121,8 +121,7 @@ top of the drawer.
 
 **What can search find?**
 Apps, contacts (if you turn that on), settings, app shortcuts, your pages, music in a music app, and
-sums like 12*7.
-It also runs short commands like "timer 5", "alarm 7:30" or "call mom".
+sums like 12*7. It also runs short commands like "timer 5", "alarm 7:30" or "call mom".
 
 <img class="clip" src="/a-home-app/clips/search.webp" alt="Swiping up opens the app drawer; tapping its search button and typing timer 5 offers to start a 5 minute timer" width="300" height="674" loading="lazy">
 
@@ -133,8 +132,10 @@ search. **Hidden** at the bottom of the drawer lists them, so you can show them 
 ## Privacy
 
 **Why does it ask for Usage access or Notification access?**
-Only for the pages that need them: Screen time reads usage to show your screen time, and the
-Music page reads what's playing. Neither is sent anywhere. See the
+Only for the parts that need them, and only if you allow it. Usage access is for the Screen time page
+and your most used apps in the drawer. Notification access is how Android lets an app see what's
+playing, for the Music page, the player by the page dots and panels. Your notifications aren't read,
+and nothing is sent anywhere. See the
 [privacy policy](/a-home-app/privacy/).
 
 **How do I use Private Space?**
