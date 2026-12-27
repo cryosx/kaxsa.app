@@ -120,8 +120,8 @@ its sections, and the number of columns. To sort your apps another way, tap the 
 top of the drawer.
 
 **What can search find?**
-Apps, contacts (if you turn that on), settings, app shortcuts, your pages, music in a music app, and
-sums like 12*7. It also runs short commands like "timer 5", "alarm 7:30" or "call mom".
+Apps, contacts (if you turn that on), settings, app shortcuts, your pages, and sums like
+12*7. It also runs short commands like "timer 5", "alarm 7:30" or "call mom".
 
 <img class="clip" src="/a-home-app/clips/search.webp" alt="Swiping up opens the app drawer; tapping its search button and typing timer 5 offers to start a 5 minute timer" width="300" height="674" loading="lazy">
 
