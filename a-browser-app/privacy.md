@@ -6,7 +6,7 @@ permalink: /a-browser-app/privacy/
 
 # a browser app privacy policy
 
-*Effective: December 24, 2026*
+*Effective: December 28, 2026*
 
 a browser app is a web browser for Android, published by Kaxsa, a registered trade name in Hawaii ("kaxsa", "we").
 It's built on GeckoView, Firefox's engine, with an ad blocker of our own. It has no accounts, no ads, no analytics and no servers of its own. We never receive what you browse, type or save.
@@ -57,7 +57,8 @@ you add them.
 ## Backups
 
 If backup is on in your phone's settings, Android may include the browser's data (such as your tabs,
-bookmarks, settings, learning progress, and the Library's series with the text read on its pages) in your
+bookmarks, settings, learning progress, which extensions you have, and the Library's series with the text
+read on its pages) in your
 phone's backup to your Google account, encrypted with your screen lock. Left out of it: the pictures
 you added to the Library, which stay on the phone; the browser's cookies, site data and caches;
 and saved passwords, which can't be read on another phone, since their key never leaves the phone.
@@ -117,7 +118,8 @@ described:
 - **Video chapters:** on a YouTube video, the browser may fetch the video's page from YouTube once,
   as the site itself would, to show its chapters.
 - **Extensions:** Find Extensions opens addons.mozilla.org. Extensions you add are checked for
-  updates there once a day. Mozilla's privacy policy applies to addons.mozilla.org.
+  updates there once a day. After you restore a backup, the ones it lists are downloaded from there
+  again if you choose to add them back. Mozilla's privacy policy applies to addons.mozilla.org.
 - **Reading aloud** uses your phone's own text-to-speech service, whose provider's policy applies.
 - **Google Translate (optional):** when you choose Google Translate on the reader's text, the text is
   handed to the Google Translate app on your phone, and from there to Google. Google's privacy
