@@ -6,7 +6,7 @@ permalink: /a-home-app/privacy/
 
 # a home app privacy policy
 
-*Effective: December 27, 2026*
+*Effective: December 28, 2026*
 
 a home app is a home-screen launcher for Android, published by Kaxsa, a registered trade name in Hawaii ("kaxsa", "we").
 It has no accounts, no ads, no analytics and no servers of its own. Everything it learns about you stays on your phone.
@@ -59,6 +59,12 @@ It has no accounts, no ads, no analytics and no servers of its own. Everything i
   playing (its waveform, likes and where it came from), your music library's search results, mixes
   and covers on the phone, so the Music page and the app drawer's search can show them. Only kaxsa's
   own apps can read this; it never leaves the phone.
+- **Lock screen, Screenshot, Recent apps and Power menu actions (optional):** these need an Android
+  permission you turn on yourself. With the accessibility service, a home app uses Android's
+  Accessibility API only to run these four actions when you ask: it can't read what's on your screen
+  or see what you do in other apps, and Android takes and keeps the screenshots. Lock screen can use
+  device admin instead, which can only lock the screen. Neither collects or shares anything, and you
+  can turn them off at any time in Settings → Privacy → Lock & system actions.
 - **Brightness (optional):** the brightness slider on Quick actions changes the screen brightness
   with Android's "Modify system settings" access, asked for the first time you use it.
 
