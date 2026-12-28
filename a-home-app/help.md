@@ -103,6 +103,15 @@ are in Settings › Page dots row. Long-press an app for its own flick up and do
 
 <img class="clip" src="/a-home-app/clips/corner.webp" alt="Swiping in from the top right corner opens a petal in the corner, then quick settings" width="300" height="674" loading="lazy">
 
+**Can I double-tap to lock my phone?**
+Yes: in Settings › Gestures, tap **Double-tap an empty spot**, then **Phone**, then **Lock screen**
+(Pro). Android needs your OK first, one of two ways. With the accessibility service, your fingerprint or face
+still unlocks the phone. Device admin is quicker to turn on, but you type your PIN after each lock.
+Either way, a home app can only lock the screen with it, and can't read what's on it.
+
+**Why can't I uninstall a home app?**
+Device admin is on. Turn it off in Settings › Privacy › **Lock screen action**, then uninstall.
+
 **Can the dock or search bar change the volume?**
 Yes: in Settings › Gestures › Swipes, set **Slide on the search bar** or **Slide on the dock** to
 Volume or Brightness (Pro). Then slide a finger along it.
