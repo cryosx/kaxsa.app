@@ -6,7 +6,7 @@ permalink: /a-home-app/privacy/
 
 # a home app privacy policy
 
-*Effective: December 24, 2026*
+*Effective: December 27, 2026*
 
 a home app is a home-screen launcher for Android, published by Kaxsa, a registered trade name in Hawaii ("kaxsa", "we").
 It has no accounts, no ads, no analytics and no servers of its own. Everything it learns about you stays on your phone.
@@ -75,6 +75,9 @@ Uninstalling a home app deletes all of this.
   privacy policy applies.
   A backup file holds your layout and settings, including your feed's sources, shopping lists,
   countdowns, habits, and the contacts on your Quick actions tiles and People page. Keep it somewhere you trust.
+  You can protect them with a backup code or your own password: they're then encrypted, and the
+  code or password stays on your phone unless you send it somewhere. A private home kept in Android's Private Space is left
+  out of Android's backup, and saves only protected files.
 
 ## When a home app connects to the internet
 
