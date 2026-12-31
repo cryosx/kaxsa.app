@@ -6,7 +6,7 @@ permalink: /a-browser-app/privacy/
 
 # a browser app privacy policy
 
-*Effective: December 28, 2026*
+*Effective: December 30, 2026*
 
 a browser app is a web browser for Android, published by Kaxsa, a registered trade name in Hawaii ("kaxsa", "we").
 It's built on GeckoView, Firefox's engine, with an ad blocker of our own. It has no accounts, no ads, no analytics and no servers of its own. We never receive what you browse, type or save.
@@ -85,7 +85,7 @@ described:
   that publish them (EasyList, uBlock Origin, AdGuard, Fanboy and malware-filter). Only the lists
   are downloaded; nothing about your browsing is sent.
 - **Dangerous sites (on by default):** lists of sites known for phishing, malware and scams are
-  downloaded once a day from HaGeZi's project on GitHub. The sites you open are checked against them
+  downloaded once a day from HaGeZi's project on GitHub, or its copy on GitLab. The sites you open are checked against them
   on the phone; nothing about your browsing is sent.
 - **Site icons:** a page's icon is fetched from the address the page gives for it, without cookies.
 - **Translating pages:** the first time you translate between two languages, the language models
