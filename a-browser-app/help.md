@@ -105,6 +105,10 @@ corners. They stay until you close them with their × or swipe them toward their
 
 {% include clip.html folder="/a-browser-app/clips/" name="corners" alt="With the two right corners set to show them, swiping in from each brings out a floating bar of buttons, one at the top and one at the bottom. Tapping × closes each" %}
 
+**Can I move an actions bar somewhere else?**
+Yes. Pull it toward the middle of the page and hold it still until it comes loose, then drag it up or down. It stays where you let go.
+To put it back, drag it to the top or the bottom. You can also tap the button beside its × and turn Detached on or off.
+
 **How do I choose what's on an actions bar?**
 Go to Settings › Gestures › Buttons and tap a bar. Tap an action to add it, tap × to take one off, and
 hold one on the bar and drag it to change the order.
