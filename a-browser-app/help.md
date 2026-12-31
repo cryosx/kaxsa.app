@@ -32,9 +32,9 @@ Yes. Open Settings › Start Page and turn on Search Bar. You can choose the pag
 
 **How do I change what the buttons do?**
 Hold the button at the left or right of the bottom bar, or the tabs button at the top, and pick what it
-does. All Actions, at the end of the list, has everything the browser can do, and Nothing.
+does, then tap Done. All Actions, at the end, has everything the browser can do. Nothing turns the button off.
 
-{% include clip.html folder="/a-browser-app/clips/" name="button" alt="Holding the New Tab button opens its choices. Find in Page is chosen, and the button then opens Find in Page" %}
+{% include clip.html folder="/a-browser-app/clips/" name="button" alt="Holding the New Tab button opens its choices. Find in Page and then Done are tapped, and the button now opens Find in Page" %}
 
 **Where are Back and Forward?**
 Swipe in from either side of the screen, or use Android's back button, to go back. Both arrows are at the top of the menu. To have them
@@ -126,15 +126,15 @@ top to let go.
 
 **How do I group tabs?**
 In the tab list, hold a tab and drag it onto the middle of another one. You can also hold a tab, let go,
-and choose Add to Group. Each group has a name and a color.
+and pick a group, or New, under Group. Each group has a name and a color.
 
-{% include clip.html folder="/a-browser-app/clips/" name="group" alt="A tab is held and dragged onto another one. The new group gets the name To Read" %}
+{% include clip.html folder="/a-browser-app/clips/" name="group" alt="In the tab list, a tab is held and dragged onto another one. The new group gets the name To Read" %}
 
 **How do I keep a tab open for good?**
-Hold it in the strip or in the tab list, then choose Pin Tab. It shows as just its site's icon in the strip, and Close All, swipes and
-the Close Tab gesture leave it alone. To let it go, hold it and choose Unpin Tab or Close Tab.
+Hold it in the strip or in the tab list, then choose Pin. Its × gives way to a pin, and Close All, swipes and
+the Close Tab gesture leave it alone. To let it go, hold it and choose Unpin or Close.
 
-{% include clip.html folder="/a-browser-app/clips/" name="pin" alt="A tab in the strip is held and Pin Tab is chosen. The tab becomes its site's icon and stays in the strip" %}
+{% include clip.html folder="/a-browser-app/clips/" name="pin" alt="A tab in the strip is held and Pin is chosen. Its × goes, and its icon gets a small pin" %}
 
 **How do I close a lot of tabs at once?**
 In the tab list, tap Select at the top, then tap the tabs you want. Hold a tab to select every one between it and the
@@ -158,22 +158,22 @@ It's off when you install the app. Tap Turn On under Get Set Up on the start pag
 downloads its filter lists the first time.
 
 **I still see ads.**
-Open Menu › Ad Blocker and turn on more filter lists. Only EasyList is on at first, because it's the least likely to
+Open Menu › Ad Blocker and turn on more filter lists. Only two are on at first, EasyList and one for cookie notices, because they're the least likely to
 break sites. The lists that block more are more likely to.
 
 **How do I hide something myself?**
-Open Menu › Ad Blocker, tap Hide Something on This Page, and tap what you want gone.
+Open Menu › Ad Blocker, tap Hide More, and tap what you want gone. Then tap Hide It.
 
-{% include clip.html folder="/a-browser-app/clips/" name="hide" alt="In the ad blocker, opened from the menu, Hide Something on This Page is chosen. A banner on the page is tapped, then Hide, and it is gone" %}
+{% include clip.html folder="/a-browser-app/clips/" name="hide" alt="In the ad blocker, opened from the menu, Hide More is tapped. A banner on the page is tapped, then Hide It, and it is gone" %}
 
 **The blocker broke a site.**
-Open Menu › Ad Blocker and turn blocking off for that site. To fix only one part, open Blocked on This Page or
-Hidden on This Page and let that part through.
+Open Menu › Ad Blocker and turn blocking off for that site. To fix only one part, open See Blocked or
+Show Hidden and let that part through.
 
 ## Translation
 
 **How do I translate a whole page?**
-Tap the translate button in the address bar, or Menu › Translate Page. Pick the languages and tap
+Tap the translate button in the address bar, or Menu › Translate. Pick the languages and tap
 Translate. Show Original brings the page back.
 
 {% include clip.html folder="/a-browser-app/clips/" name="translate" alt="The translate button is tapped, then Translate, and a French page turns into English" %}
@@ -189,7 +189,7 @@ Settings has a switch that removes the button.
 
 **What is the translation glass?**
 A lens you move over a page. A card shows the text under it with its translation, including text in pictures. Open it from
-Translate Page › Translation Glass. Drag it to move it, and pinch it or drag its corner to resize it. When there are several
+Menu › Translate › Translation Glass. Drag it to move it, and pinch it or drag its corner to resize it. When there are several
 texts under it, step through them with the card's arrows.
 
 {% include clip.html folder="/a-browser-app/clips/" name="glass" alt="The glass is dragged over a French story, and a card shows each paragraph with its English translation" %}
@@ -220,10 +220,10 @@ Open the comic's page and tap Menu › Reading and Languages › Read a Bubble. 
 its text. Tap Show Translation for what it means. For text with no bubble around it, tap Draw Around Text and
 draw around it.
 
-{% include clip.html folder="/a-browser-app/clips/" name="bubble" alt="Read a Bubble is chosen from the menu. A speech bubble is tapped, and a card shows its Japanese text, how it is read and its translation" %}
+{% include clip.html folder="/a-browser-app/clips/" name="bubble" alt="Read a Bubble is chosen from the menu. A speech bubble is tapped, and a card shows its Japanese text and how it is read. Show Translation then shows what it means" %}
 
 **Why is the translation behind a button?**
-So you can try the line yourself first. To always see it, open the reader with the book button, then Reader Settings, and turn off
+So you can try the line yourself first. To always see it, open ⋮ › Reader, then Reader Settings, and turn off
 Behind a Tap under Translation.
 
 **How do I go to the next page?**
@@ -231,7 +231,7 @@ Use the arrows at the top. They turn the site's own pages. If a site's pages can
 the picture and turn the page yourself.
 
 **It reads the wrong language.**
-Tap the languages at the top, such as "JA → EN", and choose the one the comic is in.
+Before you read anything, tap the languages, such as "JA → EN". After that, they're in ⋮ › Languages. Choose the one the comic is in.
 
 **A word was read wrong.**
 Tap ⋮ on the card, then Correct the Text. You can zoom the picture while you type. Read Again lets you crop or clean up the
@@ -248,22 +248,22 @@ Japanese, Chinese (simplified and traditional) and Korean. The reader breaks eac
 how they're read, what they mean, their level and notes on the grammar. In other languages it shows the text and its translation.
 
 **How do I see the readings?**
-In the reader (the book button), turn on Furigana or Romaji for Japanese, Pinyin for Chinese or Romanization for Korean,
+In the reader (⋮ › Reader while you read a comic), turn on Furigana or Romaji for Japanese, Pinyin for Chinese or Romanization for Korean,
 at the top. Turn on Words and Grammar there too, and each card gets Details, which breaks its line down.
 
 **How do I look a word up?**
 Tap it. For Japanese and Chinese, the app offers to download its dictionary the first time. The Korean one comes with
-the app and sets itself up the first time you read Korean. For a Japanese or Korean verb or adjective, Word Forms shows all its forms, with
+the app and sets itself up the first time you read Korean. For a Japanese or Korean verb or adjective, Forms, further down, shows all its forms, with
 the one on the page marked.
 
-{% include clip.html folder="/a-browser-app/clips/" name="word" alt="The word 来 is tapped and its meanings show. Word Forms then lists every form of 来る, with 来た, the one on the page, lit" %}
+{% include clip.html folder="/a-browser-app/clips/" name="word" alt="The word 来 is tapped and its meanings show. Forms, below them, then lists every form of 来る, with 来た, the one on the page, lit" %}
 
 **Are there charts for the alphabets?**
 Yes, in Menu › Reading and Languages › Language Charts: hiragana, katakana, Hangul, tones and pinyin, letters that look alike, particles, endings,
 counters, sound effects and more. What's in the text you're reading is lit. Tap anything to hear it, and Practice quizzes you.
-While you read, they're a tap away: tap the languages at the top, then Japanese Charts.
+While you read a comic, they're in ⋮ › Languages too, behind the button with letters on it.
 
-{% include clip.html folder="/a-browser-app/clips/" name="charts" alt="From the languages at the top, Japanese Charts opens the hiragana chart, with the letters of the bubble being read lit" %}
+{% include clip.html folder="/a-browser-app/clips/" name="charts" alt="From ⋮, Languages opens, and its charts button leads to the hiragana chart, with the letters of the bubble being read lit" %}
 
 **Can it explain a line?**
 On phones that have Gemini Nano, tap Explain on a card. It runs on your phone, and it can make mistakes.
@@ -277,8 +277,7 @@ How early learners usually meet a word: JLPT N5 to N1 for Japanese, HSK 1 to 9 f
 Intermediate and Advanced for Korean. The JLPT publishes no official word lists, so its levels are a guide.
 
 **How do I save words to study?**
-Tap the bookmark beside a word in a card's list of words. The glass's card lists them right away. For a comic's card, turn on Words in
-the reader first, then open the card's Details. Menu › Reading and Languages › Study Words reviews
+Tap the word, then Study It. Menu › Reading and Languages › Study Words reviews
 your words as flashcards, and brings each one back just before you'd forget it.
 
 {% include clip.html folder="/a-browser-app/clips/" name="study" alt="A review in Study Words: the word in its sentence, then its reading and meaning, then Good, which brings it back in 3 days" %}
