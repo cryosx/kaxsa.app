@@ -9,7 +9,7 @@ permalink: /a-browser-app/help/
 How to use the browser, and answers to common questions. Something missing? Write to
 [kaxsa.contact@gmail.com](mailto:kaxsa.contact@gmail.com).
 
-[Getting started](#getting-started) · [Gestures](#gestures) · [Tabs](#tabs) ·
+[Getting started](#getting-started) · [Gestures](#gestures) · [Videos](#videos) · [Tabs](#tabs) ·
 [Ad blocker](#ad-blocker) · [Translation](#translation) · [Comics](#reading-comics) ·
 [Learning a language](#learning-a-language) · [Following sites](#following-sites) · [Privacy](#privacy-and-your-data) · [Plus](#a-browser-app-plus)
 
@@ -25,20 +25,20 @@ see its name.
 On a new install, tap Set under Get Set Up on the start page. Or in Android's Settings, open Apps › Default apps › Browser app and pick a browser app.
 
 **How do I change the search engine?**
-Tap the address bar, then the icon at its start. It's also in Settings › Search Engine.
+Tap the address bar, then the icon at its start. It's also in Settings › Search.
 
 **Can the start page have a search bar?**
 Yes. Open Settings › Start Page and turn on Search Bar. You can choose the page's other sections there too.
 
 **How do I change what the buttons do?**
 Hold the button at the left or right of the bottom bar, or the tabs button at the top, and pick what it
-does. All Actions, at the end of the list, has everything the browser can do, and Nothing.
+does, then tap Done. All Actions, at the end, has everything the browser can do. Nothing turns the button off.
 
-{% include clip.html folder="/a-browser-app/clips/" name="button" alt="Holding the New Tab button opens its choices. Find in Page is chosen, and the button then opens Find in Page" %}
+{% include clip.html folder="/a-browser-app/clips/" name="button" alt="Holding the New Tab button opens its choices. Find in Page and then Done are tapped, and the button now opens Find in Page" %}
 
 **Where are Back and Forward?**
 Swipe in from either side of the screen, or use Android's back button, to go back. Both arrows are at the top of the menu. To have them
-beside the address, open Settings › Gestures and Controls › Buttons › End of the Address and choose Back and Forward.
+beside the address, open Settings › Gestures › Buttons and choose Back, Forward under End of the Address.
 
 **How do I bring my bookmarks from another browser?**
 Export them there as a file (Chrome, Firefox and Safari can all do it on a computer). Then open
@@ -49,13 +49,23 @@ Export them as a CSV file from Google Password Manager, Chrome, Firefox, Safari,
 KeePass. Then open Settings › Passwords, tap ⋮ and Import Passwords. Delete the file afterward, since anyone
 who opens it can read your passwords. The app offers to do it for you.
 
+**Can I put a picture behind the browser?**
+Yes. Open Settings › Look › Background and choose Your Picture or your phone's wallpaper. It shows on the start page, and you can have it
+behind the tab list and around websites too. Colors from the Picture gives the buttons its colors.
+
 **A site looks wrong or doesn't work. What can I try?**
 If the ad blocker is on, turn it off for that site in Menu › Ad Blocker. Then try Menu › More for This Page › Site Settings, where
 Desktop Site and Ask as Chrome help with some sites.
 
 ## Gestures
 
-These work from the start. You can change them in Settings › Gestures and Controls.
+This is what the screen does on a new install. You can change any of it in Settings › Gestures.
+
+{% include browser-gestures.html %}
+
+If you chose Comics and Languages under Get Set Up, the left button is Read a Bubble instead of New Tab.
+
+To see the same picture with your own settings, open Settings › Gestures and tap the round button on the big picture at the top. Tap anything in it to change it.
 
 **Swipe sideways on the bottom bar** to go to the next or previous tab. Keep holding to run through more tabs.
 
@@ -68,23 +78,24 @@ These work from the start. You can change them in Settings › Gestures and Cont
 More that work from the start:
 
 - **Swipe up on the bottom bar:** show all your tabs.
+- **Swipe down on the bottom bar:** open a new tab.
+- **Swipe down on the tabs at the top:** open the Quick Panel, with every tool and page in one place.
 - **Pull down at the top of a page:** reload.
+- **Pinch in on a page:** full screen, even when you scroll up. Pinch in again, or tap the small button that shows at the
+  bottom right as you scroll, to bring the bars back.
 - **Hold a link or picture:** open it in a new tab, copy it, share it or download it.
 
 **What else can I turn on?**
-At the top of Settings › Gestures and Controls, Everything turns on the page's corners, pulling past its sides, the whole screen and
-more, all at once. Simple goes back to the usual browser swipes. To choose only some, open Page, Corners and Edges, or another page under
-Change One by One:
+In Settings › Gestures, under Set Them All at Once, Everything turns on the page's corners, pulling past its sides, the whole screen and
+more. Simple goes back to the usual browser swipes. To choose only some, open the Page tab, or another one:
 
-- **Scroll Down › Whole Screen:** the page takes the whole screen as you scroll, status bar and all.
-- **Pinch In › Lock the Whole Screen:** the whole screen stays, even when you scroll up. Pinch in again, or tap the small button at
-  the bottom right, to bring the bars back.
+- **Scrolling Down a Page › Full Screen:** the page takes the whole screen as you scroll, status bar and all.
 - **Pull Past the Bottom, the Left Side or the Right Side:** show your tabs, or go back and forward.
 - **Page Corners:** swipe in from a corner of the page, or tap it.
-- Swiping down on the bottom bar, swiping up or down on the tab strip, and tapping the very bottom of the screen.
+- Swiping up on the tab strip, and tapping the very bottom of the screen.
 
-**I had the app before version 10. Did my gestures change?**
-No. They stay as they were, the corners and the whole screen included. Simple, at the top of Settings › Gestures and Controls, gives you the
+**I had the app before. Did my gestures change with an update?**
+No. They stay as they were, so what did nothing still does nothing. Simple, in Settings › Gestures, gives you the
 new ones.
 
 **What are the actions bars?**
@@ -95,34 +106,52 @@ corners. They stay until you close them with their × or swipe them toward their
 {% include clip.html folder="/a-browser-app/clips/" name="corners" alt="With the two right corners set to show them, swiping in from each brings out a floating bar of buttons, one at the top and one at the bottom. Tapping × closes each" %}
 
 **How do I choose what's on an actions bar?**
-Go to Settings › Gestures and Controls › Buttons and tap a bar. Tap an action to add it, tap × to take one off, and
-drag the handle at the end of a row to change the order.
+Go to Settings › Gestures › Buttons and tap a bar. Tap an action to add it, tap × to take one off, and
+hold one on the bar and drag it to change the order.
 
 **What are the small arcs in the corners of the page?**
-They mark the corners you have set to do something. To see them only while you swipe, or never, change Show Corner Hints
-in Settings › Gestures and Controls › Page, Corners and Edges.
+They mark the corners you have set to do something. In Settings › Gestures › Page, Corner Hints can make them fade out a few seconds
+after you last touch the page, or show only while you swipe, or never.
 
 **Can I change what a gesture does, or turn it off?**
-Yes. In Settings › Gestures and Controls, open a page under Change One by One, tap a gesture and pick an action, or Nothing. Reset to
-Defaults, at the end of Gestures and Controls, puts everything back.
+Yes. In Settings › Gestures, open a tab, tap a gesture and pick an action, or Nothing. What only turns on or off has a switch.
+Reset to Defaults, the button at the top once you've changed something, puts everything back.
+
+**Can I hide the line at the bottom of the screen?**
+Yes. In Settings › Gestures, open Page and turn off Show the Handle. It's Android's gesture handle, so it only
+hides in the browser. Swipe up once to bring it back, and again to go home.
 
 **The page moves or turns when I only want to look at it.**
 Turn on Menu › More for This Page › Hold Page. You can then pan and zoom without the page reacting. Tap Page Held at the
 top to let go.
 
+## Videos
+
+**How do the video controls work?**
+Many videos get the browser's own controls, made for phones. Tap a minute button to jump one minute back or forward, or hold it to jump ten. On
+the video, double tap a side to skip 10 seconds, and hold to play at double speed. A video with chapters has its seekbar in parts, one
+for each.
+
+**Can I change how they look?**
+Yes. Tap ⋮ on the controls, or open Settings › Gestures › Video, and choose One Card, Low Card or On the Picture. Where a style doesn't fit
+around a video, the browser uses one that does.
+
+**I want the site's own controls.**
+Tap × on ours, or ⋮ and then Use the Site's Own Controls. To bring ours back, turn on Our Video Controls in Menu › More for This Page › Site Settings.
+
 ## Tabs
 
 **How do I group tabs?**
 In the tab list, hold a tab and drag it onto the middle of another one. You can also hold a tab, let go,
-and choose Add to Group. Each group has a name and a color.
+and pick a group, or New, under Group. Each group has a name and a color.
 
-{% include clip.html folder="/a-browser-app/clips/" name="group" alt="A tab is held and dragged onto another one. The new group gets the name To Read" %}
+{% include clip.html folder="/a-browser-app/clips/" name="group" alt="In the tab list, a tab is held and dragged onto another one. The new group gets the name To Read" %}
 
 **How do I keep a tab open for good?**
-Hold it in the strip or in the tab list, then choose Pin Tab. It shows as just its site's icon in the strip, and Close All, swipes and
-the Close Tab gesture leave it alone. To let it go, hold it and choose Unpin Tab or Close Tab.
+Hold it in the strip or in the tab list, then choose Pin. Its × gives way to a pin, and Close All, swipes and
+the Close Tab gesture leave it alone. To let it go, hold it and choose Unpin or Close.
 
-{% include clip.html folder="/a-browser-app/clips/" name="pin" alt="A tab in the strip is held and Pin Tab is chosen. The tab becomes its site's icon and stays in the strip" %}
+{% include clip.html folder="/a-browser-app/clips/" name="pin" alt="A tab in the strip is held and Pin is chosen. Its × goes, and its icon gets a small pin" %}
 
 **How do I close a lot of tabs at once?**
 In the tab list, tap Select at the top, then tap the tabs you want. Hold a tab to select every one between it and the
@@ -142,26 +171,26 @@ Menu › Private Tab. Sites and your internet provider can still see your visit.
 ## Ad blocker
 
 **How do I turn it on?**
-It's off when you install the app. Tap Turn On under Get Set Up on the start page, or turn it on in Settings › Ad Blocker. It
+It's off when you install the app. Tap Turn On under Get Set Up on the start page, or choose On at the top of Settings › Ad Blocker. It
 downloads its filter lists the first time.
 
 **I still see ads.**
-Open Menu › Ad Blocker and turn on more filter lists. Only EasyList is on at first, because it's the least likely to
+Open Menu › Ad Blocker and turn on more filter lists. Only two are on at first, EasyList and one for cookie notices, because they're the least likely to
 break sites. The lists that block more are more likely to.
 
 **How do I hide something myself?**
-Open Menu › Ad Blocker, tap Hide Something on This Page, and tap what you want gone.
+Open Menu › Ad Blocker, tap Hide More, and tap what you want gone. Then tap Hide It.
 
-{% include clip.html folder="/a-browser-app/clips/" name="hide" alt="In the ad blocker, opened from the menu, Hide Something on This Page is chosen. A banner on the page is tapped, then Hide, and it is gone" %}
+{% include clip.html folder="/a-browser-app/clips/" name="hide" alt="In the ad blocker, opened from the menu, Hide More is tapped. A banner on the page is tapped, then Hide It, and it is gone" %}
 
 **The blocker broke a site.**
-Open Menu › Ad Blocker and turn blocking off for that site. To fix only one part, open Blocked on This Page or
-Hidden on This Page and let that part through.
+Open Menu › Ad Blocker and turn blocking off for that site. To fix only one part, open See Blocked or
+Show Hidden and let that part through.
 
 ## Translation
 
 **How do I translate a whole page?**
-Tap the translate button in the address bar, or Menu › Translate Page. Pick the languages and tap
+Tap the translate button in the address bar, or Menu › Translate. Pick the languages and tap
 Translate. Show Original brings the page back.
 
 {% include clip.html folder="/a-browser-app/clips/" name="translate" alt="The translate button is tapped, then Translate, and a French page turns into English" %}
@@ -177,7 +206,7 @@ Settings has a switch that removes the button.
 
 **What is the translation glass?**
 A lens you move over a page. A card shows the text under it with its translation, including text in pictures. Open it from
-Translate Page › Translation Glass. Drag it to move it, and pinch it or drag its corner to resize it. When there are several
+Menu › Translate › Translation Glass. Drag it to move it, and pinch it or drag its corner to resize it. When there are several
 texts under it, step through them with the card's arrows.
 
 {% include clip.html folder="/a-browser-app/clips/" name="glass" alt="The glass is dragged over a French story, and a card shows each paragraph with its English translation" %}
@@ -208,10 +237,10 @@ Open the comic's page and tap Menu › Reading and Languages › Read a Bubble. 
 its text. Tap Show Translation for what it means. For text with no bubble around it, tap Draw Around Text and
 draw around it.
 
-{% include clip.html folder="/a-browser-app/clips/" name="bubble" alt="Read a Bubble is chosen from the menu. A speech bubble is tapped, and a card shows its Japanese text, how it is read and its translation" %}
+{% include clip.html folder="/a-browser-app/clips/" name="bubble" alt="Read a Bubble is chosen from the menu. A speech bubble is tapped, and a card shows its Japanese text and how it is read. Show Translation then shows what it means" %}
 
 **Why is the translation behind a button?**
-So you can try the line yourself first. To always see it, open the reader with the book button, then Reader Settings, and turn off
+So you can try the line yourself first. To always see it, open ⋮ › Reader, then Reader Settings, and turn off
 Behind a Tap under Translation.
 
 **How do I go to the next page?**
@@ -219,7 +248,7 @@ Use the arrows at the top. They turn the site's own pages. If a site's pages can
 the picture and turn the page yourself.
 
 **It reads the wrong language.**
-Tap the languages at the top, such as "JA → EN", and choose the one the comic is in.
+Before you read anything, tap the languages, such as "JA → EN". After that, they're in ⋮ › Languages. Choose the one the comic is in.
 
 **A word was read wrong.**
 Tap ⋮ on the card, then Correct the Text. You can zoom the picture while you type. Read Again lets you crop or clean up the
@@ -236,22 +265,22 @@ Japanese, Chinese (simplified and traditional) and Korean. The reader breaks eac
 how they're read, what they mean, their level and notes on the grammar. In other languages it shows the text and its translation.
 
 **How do I see the readings?**
-In the reader (the book button), turn on Furigana or Romaji for Japanese, Pinyin for Chinese or Romanization for Korean,
+In the reader (⋮ › Reader while you read a comic), turn on Furigana or Romaji for Japanese, Pinyin for Chinese or Romanization for Korean,
 at the top. Turn on Words and Grammar there too, and each card gets Details, which breaks its line down.
 
 **How do I look a word up?**
 Tap it. For Japanese and Chinese, the app offers to download its dictionary the first time. The Korean one comes with
-the app and sets itself up the first time you read Korean. For a Japanese or Korean verb or adjective, Word Forms shows all its forms, with
+the app and sets itself up the first time you read Korean. For a Japanese or Korean verb or adjective, Forms, further down, shows all its forms, with
 the one on the page marked.
 
-{% include clip.html folder="/a-browser-app/clips/" name="word" alt="The word 来 is tapped and its meanings show. Word Forms then lists every form of 来る, with 来た, the one on the page, lit" %}
+{% include clip.html folder="/a-browser-app/clips/" name="word" alt="The word 来 is tapped and its meanings show. Forms, below them, then lists every form of 来る, with 来た, the one on the page, lit" %}
 
 **Are there charts for the alphabets?**
 Yes, in Menu › Reading and Languages › Language Charts: hiragana, katakana, Hangul, tones and pinyin, letters that look alike, particles, endings,
 counters, sound effects and more. What's in the text you're reading is lit. Tap anything to hear it, and Practice quizzes you.
-While you read, they're a tap away: tap the languages at the top, then Japanese Charts.
+While you read a comic, they're in ⋮ › Languages too, behind the button with letters on it.
 
-{% include clip.html folder="/a-browser-app/clips/" name="charts" alt="From the languages at the top, Japanese Charts opens the hiragana chart, with the letters of the bubble being read lit" %}
+{% include clip.html folder="/a-browser-app/clips/" name="charts" alt="From ⋮, Languages opens, and its charts button leads to the hiragana chart, with the letters of the bubble being read lit" %}
 
 **Can it explain a line?**
 On phones that have Gemini Nano, tap Explain on a card. It runs on your phone, and it can make mistakes.
@@ -265,8 +294,7 @@ How early learners usually meet a word: JLPT N5 to N1 for Japanese, HSK 1 to 9 f
 Intermediate and Advanced for Korean. The JLPT publishes no official word lists, so its levels are a guide.
 
 **How do I save words to study?**
-Tap the bookmark beside a word in a card's list of words. The glass's card lists them right away. For a comic's card, turn on Words in
-the reader first, then open the card's Details. Menu › Reading and Languages › Study Words reviews
+Tap the word, then Study It. Menu › Reading and Languages › Study Words reviews
 your words as flashcards, and brings each one back just before you'd forget it.
 
 {% include clip.html folder="/a-browser-app/clips/" name="study" alt="A review in Study Words: the word in its sentence, then its reading and meaning, then Good, which brings it back in 3 days" %}
@@ -306,17 +334,17 @@ On Android 14 and later, with password managers that accept this browser. Google
 nothing with it. Sign in with your password there instead.
 
 **How do I back everything up, or move to a new phone?**
-Settings › Backup and Restore saves your tabs, bookmarks, history, study words and settings in one
+Settings › Backup saves your tabs, bookmarks, history, study words and settings in one
 file. You can also have it back up on its own every day or week. On the new phone, tap Restore from a File in
 the same place. Saved passwords are included if you encrypt the backup or set a backup password for them.
 
 **Can I encrypt my backups?**
-Yes. Turn on Encrypt Backups in Settings › Backup and Restore. The app makes a recovery code and shows it to you. Save it somewhere other
+Yes. Turn on Encrypt Backups in Settings › Backup. The app makes a recovery code and shows it to you. Save it somewhere other
 than your phone, because it's the only way to open the backup on another phone. On this one, your fingerprint or screen lock is enough. Encrypted
 backups include your saved passwords.
 
 **How do I clear my history or cookies?**
-Settings › Clear Browsing Data. For one site only, use Menu › More for This Page › Site Settings › Clear Site Data.
+Settings › Clear Data. For one site only, use Menu › More for This Page › Site Settings › Clear Site Data.
 
 **What does the app send to you?**
 Nothing. For what it asks other sites for, see the [privacy policy](/a-browser-app/privacy/).
