@@ -25,7 +25,7 @@ see its name.
 On a new install, tap Set under Get Set Up on the start page. Or in Android's Settings, open Apps › Default apps › Browser app and pick a browser app.
 
 **How do I change the search engine?**
-Tap the address bar, then the icon at its start. It's also in Settings › Search Engine.
+Tap the address bar, then the icon at its start. It's also in Settings › Search.
 
 **Can the start page have a search bar?**
 Yes. Open Settings › Start Page and turn on Search Bar. You can choose the page's other sections there too.
@@ -318,17 +318,17 @@ On Android 14 and later, with password managers that accept this browser. Google
 nothing with it. Sign in with your password there instead.
 
 **How do I back everything up, or move to a new phone?**
-Settings › Backup and Restore saves your tabs, bookmarks, history, study words and settings in one
+Settings › Backup saves your tabs, bookmarks, history, study words and settings in one
 file. You can also have it back up on its own every day or week. On the new phone, tap Restore from a File in
 the same place. Saved passwords are included if you encrypt the backup or set a backup password for them.
 
 **Can I encrypt my backups?**
-Yes. Turn on Encrypt Backups in Settings › Backup and Restore. The app makes a recovery code and shows it to you. Save it somewhere other
+Yes. Turn on Encrypt Backups in Settings › Backup. The app makes a recovery code and shows it to you. Save it somewhere other
 than your phone, because it's the only way to open the backup on another phone. On this one, your fingerprint or screen lock is enough. Encrypted
 backups include your saved passwords.
 
 **How do I clear my history or cookies?**
-Settings › Clear Browsing Data. For one site only, use Menu › More for This Page › Site Settings › Clear Site Data.
+Settings › Clear Data. For one site only, use Menu › More for This Page › Site Settings › Clear Site Data.
 
 **What does the app send to you?**
 Nothing. For what it asks other sites for, see the [privacy policy](/a-browser-app/privacy/).
