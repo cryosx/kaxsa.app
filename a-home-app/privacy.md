@@ -6,7 +6,7 @@ permalink: /a-home-app/privacy/
 
 # a home app privacy policy
 
-*Effective: December 28, 2026*
+*Effective: December 31, 2026*
 
 a home app is a home-screen launcher for Android, published by Kaxsa, a registered trade name in Hawaii ("kaxsa", "we").
 It has no accounts, no ads, no analytics and no servers of its own. Everything it learns about you stays on your phone.
@@ -29,7 +29,7 @@ It has no accounts, no ads, no analytics and no servers of its own. Everything i
   or search app only when you tap it. Nothing is sent as you type.
 - **Usage access (optional):** if you sort the app drawer by usage, show "Most used" apps, or add the
   Screen time page, a home app reads how long you used each app (and how often you unlocked the
-  phone), using Android's Usage access. It's only used to sort the list and draw those totals.
+  phone), using Android's Usage access. It's only used to sort the list, draw those totals and show your recent apps when you pick two for split screen.
 - **Notification access (optional):** if you add the Music page and allow notification access, a
   home app reads what is playing (title, artist, album art, progress) so it can show it with
   controls. It doesn't read or keep your notifications.
@@ -59,12 +59,9 @@ It has no accounts, no ads, no analytics and no servers of its own. Everything i
   playing (its waveform, likes and where it came from), your music library's search results, mixes
   and covers on the phone, so the Music page and the app drawer's search can show them. Only kaxsa's
   own apps can read this; it never leaves the phone.
-- **Lock screen, Screenshot, Recent apps and Power menu actions (optional):** these need an Android
-  permission you turn on yourself. With the accessibility service, a home app uses Android's
-  Accessibility API only to run these four actions when you ask: it can't read what's on your screen
-  or see what you do in other apps, and Android takes and keeps the screenshots. Lock screen can use
-  device admin instead, which can only lock the screen. Neither collects or shares anything, and you
-  can turn them off at any time in Settings → Privacy → Lock & system actions.
+- **Lock screen action (optional):** locking your phone from a gesture or button uses Android's device
+  admin, which you turn on yourself. a home app can only lock the screen with it. It collects and shares
+  nothing, and you can turn it off at any time in Settings → Privacy → Lock screen.
 - **Brightness (optional):** the brightness slider on Quick actions changes the screen brightness
   with Android's "Modify system settings" access, asked for the first time you use it.
 
@@ -89,7 +86,8 @@ Uninstalling a home app deletes all of this.
 
 a home app only connects to the services you choose for your news feed, and to Google Play:
 
-- **Weather (optional):** you type a place; your phone's built-in geocoding service turns it into
+- **Weather (optional):** you search for a place and pick it. Most are found in a list inside the app. If what you
+  type isn't in it, the text goes to your phone's built-in geocoding service, which finds its
   coordinates. a home app never uses your device location. The coordinates, rounded to about 1 km, are
   sent to MET Norway (api.met.no) for the forecast and the day's sunrise and sunset and, for places in the US, to the US National
   Weather Service (api.weather.gov) for weather alerts. If you add the "Near you" daily pick, the same
@@ -104,7 +102,16 @@ a home app only connects to the services you choose for your news feed, and to G
   county's names to Wikidata to find your library system. Their official websites come from a list of .gov sites built
   into the app; only when it has none for your city, county or state are the county and state codes
   and the city's name sent to Wikidata (query.wikidata.org) to look one up. The county and state
-  codes are sent to FEMA (fema.gov) for disaster declarations. The country is sent to Nager.Date (date.nager.at) for public holidays. Links to
+  codes are sent to FEMA (fema.gov) for disaster declarations. The country is sent to Nager.Date (date.nager.at) for public holidays. In Canada and the United
+  Kingdom, the rounded coordinates are sent to Environment and Climate Change Canada
+  (api.weather.gc.ca) or the Environment Agency (environment.data.gov.uk) for official weather or
+  flood warnings. In most of Europe and in Israel, only the country is sent to
+  MeteoAlarm (feeds.meteoalarm.org) for its official weather warnings; the ones for your place are picked out on
+  your phone. For US beaches, the nearest coastal
+  forecast office is found with a list built into the app, and only that office's code is sent to the National
+  Weather Service for its surf forecast. Volcano alerts come from the US Geological Survey
+  (volcanoes.usgs.gov) as one list for the whole country. "Find nearby" hands a search and the rounded coordinates to your maps app, and
+  helplines open your phone app with the number filled in, only when you tap them. Links to
   official sites and vote.gov open in your browser only when you tap them.
 - **Event calendars and events pages (optional):** calendar links and events pages you add on the
   Your area page, for places you follow such as your library, a museum, a theater or a team, are loaded
@@ -120,7 +127,8 @@ a home app only connects to the services you choose for your news feed, and to G
   of Chicago and the Cleveland Museum of Art; the word of the day from Wiktionary; NASA's image of
   the day; NASA's latest picture of the whole Earth (its EPIC camera); and Wikimedia Commons' media of the
   day; a recipe of the day from the Wikibooks Cookbook; places near you from Wikipedia; and a
-  destination of the day from Wikivoyage, each loaded from that organization's public service. The moon phase, the joke, the puzzles (sudoku, Shadows and Daily Path), the
+  destination of the day from Wikivoyage; and the animal of the day, with its line from Wikipedia and its photo
+  and call from Wikimedia Commons (the call only when you tap it); and events from this date in history from Wikipedia; and the science fact's photo from Wikimedia Commons, each loaded from that organization's public service. The moon phase, the joke, the puzzles (sudoku, Shadows, Daily Path, Hive and Picture puzzle), the science fact itself, the
   poem and the book reading of the day are bundled with the app or worked out on your phone, and need
   no connection.
 - **Books (optional):** the Books page loads Project Gutenberg's list of popular books and, when you

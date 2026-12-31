@@ -82,6 +82,16 @@ Settings › Home screen.
 Long-press it. Its menu shows every clock style as it looks, with the font and time format. You can
 add as many clocks as you like, each with its own style. Most styles are part of Pro.
 
+**Can I change the app's colors?**
+They follow your wallpaper. To pick your own, turn on **Use Your Own Colors** in Settings › Colors.
+
+**Can I open two apps side by side?**
+On Android 17, yes. Long-press an app and tap **Open Beside…**, then pick the other one. **Save** keeps
+the pair as one icon on home. You can also hold one app over another on home and choose **Pair**.
+
+**How do I change the weather's units or its picture?**
+Settings › Weather has metric, US and UK units, and the painted place the weather is drawn in.
+
 **Can I make my own wallpaper?**
 Yes: Settings › Home screen › Wallpaper › Make a Wallpaper draws landscapes on your phone. Pick a
 scene, then change its shapes, colors, sky and light. Four scenes are free to save and set, and the
@@ -105,16 +115,11 @@ are in Settings › Page dots row. Long-press an app for its own flick up and do
 
 **Can I double-tap to lock my phone?**
 Yes: in Settings › Gestures, tap **Double-tap an empty spot**, then **Phone**, then **Lock screen**
-(Pro). Android needs your OK first, one of two ways. With the accessibility service, your fingerprint or face
-still unlocks the phone. Device admin is quicker to turn on, but you type your PIN after each lock.
-Either way, a home app can't read what's on your screen.
-
-**Can a gesture take a screenshot, or open Recents or the power menu?**
-Yes: pick **Screenshot**, **Recent apps** or **Power menu** under **Phone** when you choose what a gesture
-or button does. They need the accessibility service, which a home app asks for the first time.
+(Pro). Android asks you to turn on device admin first. a home app can only lock the screen with it,
+and you type your PIN, pattern or password after each lock.
 
 **Why can't I uninstall a home app?**
-Device admin is on. Turn it off in Settings › Privacy › **Lock & system actions**, then uninstall.
+Device admin is on. Turn it off in Settings › Privacy › **Lock screen**, then uninstall.
 
 **Can the dock or search bar change the volume?**
 Yes: in Settings › Gestures › Swipes, set **Slide on the search bar** or **Slide on the dock** to
