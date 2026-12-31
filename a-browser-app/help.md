@@ -55,7 +55,13 @@ Desktop Site and Ask as Chrome help with some sites.
 
 ## Gestures
 
-These work from the start. You can change them in Settings › Gestures and Controls.
+This is what the screen does on a new install. You can change any of it in Settings › Gestures and Controls.
+
+{% include browser-gestures.html %}
+
+If you chose Comics and Languages under Get Set Up, the left button is Read a Bubble instead of New Tab.
+
+To see the same picture with your own settings, open Settings › Gestures and Controls and tap See Them on a Picture. Tap anything in it to change it.
 
 **Swipe sideways on the bottom bar** to go to the next or previous tab. Keep holding to run through more tabs.
 
@@ -68,7 +74,11 @@ These work from the start. You can change them in Settings › Gestures and Cont
 More that work from the start:
 
 - **Swipe up on the bottom bar:** show all your tabs.
+- **Swipe down on the bottom bar:** open a new tab.
+- **Swipe down on the tabs at the top:** open the Quick Panel, with every tool and page in one place.
 - **Pull down at the top of a page:** reload.
+- **Pinch in on a page:** full screen, even when you scroll up. Pinch in again, or tap the small button that shows at the
+  bottom right as you scroll, to bring the bars back.
 - **Hold a link or picture:** open it in a new tab, copy it, share it or download it.
 
 **What else can I turn on?**
@@ -76,15 +86,13 @@ At the top of Settings › Gestures and Controls, Everything turns on the page's
 more, all at once. Simple goes back to the usual browser swipes. To choose only some, open Page, Corners and Edges, or another page under
 Change One by One:
 
-- **Scroll Down › Whole Screen:** the page takes the whole screen as you scroll, status bar and all.
-- **Pinch In › Lock the Whole Screen:** the whole screen stays, even when you scroll up. Pinch in again, or tap the small button at
-  the bottom right, to bring the bars back.
+- **Scroll Down › Full Screen:** the page takes the whole screen as you scroll, status bar and all.
 - **Pull Past the Bottom, the Left Side or the Right Side:** show your tabs, or go back and forward.
 - **Page Corners:** swipe in from a corner of the page, or tap it.
-- Swiping down on the bottom bar, swiping up or down on the tab strip, and tapping the very bottom of the screen.
+- Swiping up on the tab strip, and tapping the very bottom of the screen.
 
-**I had the app before version 10. Did my gestures change?**
-No. They stay as they were, the corners and the whole screen included. Simple, at the top of Settings › Gestures and Controls, gives you the
+**I had the app before. Did my gestures change with an update?**
+No. They stay as they were, so what did nothing still does nothing. Simple, at the top of Settings › Gestures and Controls, gives you the
 new ones.
 
 **What are the actions bars?**
@@ -105,6 +113,10 @@ in Settings › Gestures and Controls › Page, Corners and Edges.
 **Can I change what a gesture does, or turn it off?**
 Yes. In Settings › Gestures and Controls, open a page under Change One by One, tap a gesture and pick an action, or Nothing. Reset to
 Defaults, at the end of Gestures and Controls, puts everything back.
+
+**Can I hide the line at the bottom of the screen?**
+Yes. In Settings › Gestures and Controls, open Page, then The Handle, and choose Hidden. It's Android's gesture handle, so it only
+hides in the browser. Swipe up once to bring it back, and again to go home.
 
 **The page moves or turns when I only want to look at it.**
 Turn on Menu › More for This Page › Hold Page. You can then pan and zoom without the page reacting. Tap Page Held at the
