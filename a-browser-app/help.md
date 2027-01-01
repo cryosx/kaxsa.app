@@ -9,7 +9,7 @@ permalink: /a-browser-app/help/
 How to use the browser, and answers to common questions. Something missing? Write to
 [kaxsa.contact@gmail.com](mailto:kaxsa.contact@gmail.com).
 
-[Getting started](#getting-started) · [Gestures](#gestures) · [Videos](#videos) · [Tabs](#tabs) ·
+[Getting started](#getting-started) · [Gestures](#gestures) · [Links and pictures](#links-and-pictures) · [Videos](#videos) · [Tabs](#tabs) ·
 [Ad blocker](#ad-blocker) · [Translation](#translation) · [Comics](#reading-comics) ·
 [Learning a language](#learning-a-language) · [Following sites](#following-sites) · [Privacy](#privacy-and-your-data) · [Plus](#a-browser-app-plus)
 
@@ -18,7 +18,7 @@ How to use the browser, and answers to common questions. Something missing? Writ
 **Where is everything?**
 The address bar and the menu (⋮) are at the bottom, in reach of your thumb. Your tabs are in a strip
 at the top, with a button at its end that shows how many you have. The button at the bottom left opens a new
-tab. Bookmarks, History and Downloads are at the top of the menu. Hold any button that's only an icon to
+tab. Bookmarks, History and Downloads are near the top of the menu, and what you can do with the page in front is under This Page. Hold any button that's only an icon to
 see its name.
 
 **How do I make it my default browser?**
@@ -37,7 +37,7 @@ does, then tap Done. All Actions, at the end, has everything the browser can do.
 {% include clip.html folder="/a-browser-app/clips/" name="button" alt="Holding the New Tab button opens its choices. Find in Page and then Done are tapped, and the button now opens Find in Page" %}
 
 **Where are Back and Forward?**
-Swipe in from either side of the screen, or use Android's back button, to go back. Both arrows are at the top of the menu. To have them
+Swipe in from either side of the screen, or use Android's back button, to go back. Both arrows are at the bottom of the menu, next to Reload. To have them
 beside the address, open Settings › Gestures › Buttons and choose Back, Forward under End of the Address.
 
 **How do I bring my bookmarks from another browser?**
@@ -54,7 +54,7 @@ Yes. Open Settings › Look › Background and choose Your Picture or your phone
 behind the tab list and around websites too. Colors from the Picture gives the buttons its colors.
 
 **A site looks wrong or doesn't work. What can I try?**
-If the ad blocker is on, turn it off for that site in Menu › Ad Blocker. Then try Menu › More for This Page › Site Settings, where
+If the ad blocker is on, turn it off for that site in Menu › Ads. Then try Menu › More for This Page › Site Settings, where
 Desktop Site and Ask as Chrome help with some sites.
 
 ## Gestures
@@ -83,11 +83,11 @@ More that work from the start:
 - **Pull down at the top of a page:** reload.
 - **Pinch in on a page:** full screen, even when you scroll up. Pinch in again, or tap the small button that shows at the
   bottom right as you scroll, to bring the bars back.
-- **Hold a link or picture:** open it in a new tab, copy it, share it or download it.
+- **Hold a link or picture:** everything you can do with it. See [Links and pictures](#links-and-pictures).
 
 **What else can I turn on?**
 In Settings › Gestures, under Set Them All at Once, Everything turns on the page's corners, pulling past its sides, the whole screen and
-more. Simple goes back to the usual browser swipes. To choose only some, open the Page tab, or another one:
+more. Simple goes back to the usual browser swipes. To choose only some, scroll down, or tap Page or another part at the top:
 
 - **Scrolling Down a Page › Full Screen:** the page takes the whole screen as you scroll, status bar and all.
 - **Pull Past the Bottom, the Left Side or the Right Side:** show your tabs, or go back and forward.
@@ -118,16 +118,41 @@ They mark the corners you have set to do something. In Settings › Gestures ›
 after you last touch the page, or show only while you swipe, or never.
 
 **Can I change what a gesture does, or turn it off?**
-Yes. In Settings › Gestures, open a tab, tap a gesture and pick an action, or Nothing. What only turns on or off has a switch.
+Yes. In Settings › Gestures, tap a gesture and pick an action, or Nothing. It's one long list, and the names at the top jump to each part. What only turns on or off has a switch.
 Reset to Defaults, the button at the top once you've changed something, puts everything back.
 
 **Can I hide the line at the bottom of the screen?**
-Yes. In Settings › Gestures, open Page and turn off Show the Handle. It's Android's gesture handle, so it only
+Yes. In Settings › Gestures, under Page, turn off Show the Handle. It's Android's gesture handle, so it only
 hides in the browser. Swipe up once to bring it back, and again to go home.
 
 **The page moves or turns when I only want to look at it.**
 Turn on Menu › More for This Page › Hold Page. You can then pan and zoom without the page reacting. Tap Page Held at the
 top to let go.
+
+## Links and pictures
+
+**What can I do with a link?**
+Hold it. At the top are four ways to open it, each with a small drawing: New Tab, Background (the page you're on stays in front),
+Private, and Here, in place of this page. If you have tab groups, you can open it in one of them.
+
+{% include clip.html folder="/a-browser-app/clips/" name="link" alt="A link is held and its sheet opens. Background is tapped. Held again, the sheet says the link is open in a tab, and Go to Its Tab shows it" %}
+
+Below those, what you copy is shown in full, so you can see it first:
+
+- **Copy Link** leaves out the parts that only track you.
+- **Copy Text** copies the link's words instead of its address.
+- **Edit First** puts the address in the address bar, so you can change it before you open it.
+
+**Why do I sometimes see more?**
+Some things show only when they apply: Go to Its Tab when the link is already open, Open in an app when you have the site's own app, and a red
+note when the site is on the Dangerous Sites list. A phone number or an email address has a button to call or write instead.
+
+**Does holding a link open it?**
+No. Nothing of the link is loaded until you choose to open it.
+
+**What can I do with a picture?**
+Hold it to save, copy or share it, or open it in a new tab. Read Text opens it where you can tap its text to read and translate it. Find Similar sends the
+picture's address to Google Lens, and only when you tap it. A picture that is also a link has both sets of choices.
 
 ## Videos
 
@@ -179,16 +204,17 @@ It's off when you install the app. Tap Turn On under Get Set Up on the start pag
 downloads its filter lists the first time.
 
 **I still see ads.**
-Open Menu › Ad Blocker and turn on more filter lists. Only two are on at first, EasyList and one for cookie notices, because they're the least likely to
+Open Menu › Ads and turn on more filter lists. Only two are on at first, EasyList and one for cookie notices, because they're the least likely to
 break sites. The lists that block more are more likely to.
 
 **How do I hide something myself?**
-Open Menu › Ad Blocker, tap Hide More, and tap what you want gone. Then tap Hide It.
+Open Menu › Ads, tap Hide More, and tap what you want gone. Then tap Hide It. You can also hold a link or a picture and
+tap Hide This. With the ad blocker on, it stays hidden on that site. With it off, it comes back when the page loads again.
 
 {% include clip.html folder="/a-browser-app/clips/" name="hide" alt="In the ad blocker, opened from the menu, Hide More is tapped. A banner on the page is tapped, then Hide It, and it is gone" %}
 
 **The blocker broke a site.**
-Open Menu › Ad Blocker and turn blocking off for that site. To fix only one part, open See Blocked or
+Open Menu › Ads and turn blocking off for that site. To fix only one part, open See Blocked or
 Show Hidden and let that part through.
 
 ## Translation
@@ -227,7 +253,7 @@ Tap the book button at the top while the glass is out. The reader shows everythi
 copy it, share it or have it read aloud.
 
 **Can I read a page's comments?**
-Yes, with Menu › Reading and Languages › Read Comments. A card shows them one at a time, translated, and the page scrolls along. If it picks the wrong thing,
+Yes, with Menu › Reading › Read Comments. A card shows them one at a time, translated, and the page scrolls along. If it picks the wrong thing,
 tap Tap a Comment at the top, then one of the comments.
 
 **Some words weren't translated, or the translation is odd.**
@@ -237,7 +263,7 @@ hardest. Check that the From language is right first.
 ## Reading comics
 
 **How do I read a speech bubble?**
-Open the comic's page and tap Menu › Reading and Languages › Read a Bubble. The page opens as a picture. Tap a bubble, and a card below shows
+Open the comic's page and tap Menu › Reading › Read a Bubble. The page opens as a picture. Tap a bubble, and a card below shows
 its text. Tap Show Translation for what it means. For text with no bubble around it, tap Draw Around Text and
 draw around it.
 
@@ -280,7 +306,7 @@ the one on the page marked.
 {% include clip.html folder="/a-browser-app/clips/" name="word" alt="The word 来 is tapped and its meanings show. Forms, below them, then lists every form of 来る, with 来た, the one on the page, lit" %}
 
 **Are there charts for the alphabets?**
-Yes, in Menu › Reading and Languages › Language Charts: hiragana, katakana, Hangul, tones and pinyin, letters that look alike, particles, endings,
+Yes, in Menu › Reading › Language Charts: hiragana, katakana, Hangul, tones and pinyin, letters that look alike, particles, endings,
 counters, sound effects and more. What's in the text you're reading is lit. Tap anything to hear it, and Practice quizzes you.
 While you read a comic, they're in ⋮ › Languages too, behind the button with letters on it.
 
@@ -298,7 +324,7 @@ How early learners usually meet a word: JLPT N5 to N1 for Japanese, HSK 1 to 9 f
 Intermediate and Advanced for Korean. The JLPT publishes no official word lists, so its levels are a guide.
 
 **How do I save words to study?**
-Tap the word, then Study It. Menu › Reading and Languages › Study Words reviews
+Tap the word, then Study It. Menu › Reading › Study Words reviews
 your words as flashcards, and brings each one back just before you'd forget it.
 
 {% include clip.html folder="/a-browser-app/clips/" name="study" alt="A review in Study Words: the word in its sentence, then its reading and meaning, then Good, which brings it back in 3 days" %}
@@ -309,7 +335,7 @@ The app counts it as one you know. You can take it back in Study Words › Words
 ## Following sites
 
 **How do I see what's new on a site?**
-Open the site and go to Menu › Reading and Languages › Feeds, then tap Follow This Page's Feed. It works on sites that offer a feed. What's
+Open the site and go to Menu › Reading › Feeds, then tap Follow This Page's Feed. It works on sites that offer a feed. What's
 new shows in Feeds and on the start page.
 
 **Can I follow a manga series?**
