@@ -6,7 +6,7 @@ permalink: /a-home-app/privacy/
 
 # a home app privacy policy
 
-*Effective: January 1, 2027*
+*Effective: December 31, 2026*
 
 a home app is a home-screen launcher for Android, published by Kaxsa, a registered trade name in Hawaii ("kaxsa", "we").
 It has no accounts, no ads, no analytics and no servers of its own. Everything it learns about you stays on your phone.
