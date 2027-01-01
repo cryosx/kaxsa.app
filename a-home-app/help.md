@@ -19,6 +19,11 @@ Settings › Set default home app. Pressing Home then brings you here.
 Tap the search button at the top of Settings and type what you want in your own words, like
 "bigger icons" or "vibration". Simple switches work right in the results.
 
+**Is there a quick tour?**
+Yes: **Worth knowing** shows what this launcher does that others don't, in short clips, main features
+first and then the hidden ones. It opens once on a new install, and it's in Settings › About after that. For one page or part at a time, tap the **?** in its menu, or open
+**How it works** in Settings › About.
+
 **How do I go back to my old launcher?**
 In Android's Settings, open Apps › Default apps › Home app and pick it. Your layout in a home
 app stays as it was, in case you come back.
@@ -82,7 +87,8 @@ Settings › Home screen.
 
 **How do I change the clock?**
 Long-press it. Its menu shows every clock style as it looks, with the font and time format. You can
-add as many clocks as you like, each with its own style. Most styles are part of Pro.
+add as many clocks as you like, each with its own style. Most styles are part of Pro. A tap on the
+time opens the Clock page and a tap on the date your calendar; **Taps** in the same menu changes that.
 
 **Can I change the app's colors?**
 They follow your wallpaper. To pick your own, turn on **Use Your Own Colors** in Settings › Colors.
@@ -162,6 +168,29 @@ calendar app, so each one doesn't come twice.
 Yes: turn off **Built-in calendar** in Settings › Home screen › More. Days and events then open in your
 calendar app.
 
+**What's the difference between an event, a task and a routine?**
+An event is something that happens. A task is something you do once: until you tick it off, it moves
+along to today. A routine is the same but comes round again, like trash day. Tap + in the calendar to
+add any of them. Tasks and routines are kept on your phone and in your backups, not in Google Tasks.
+
+**Can it show state holidays?**
+Yes, for US states that close their offices on days of their own. It uses the state of your weather
+place, and the calendars list can pick another state or turn them off.
+
+## Clock and timers
+
+**How do I start a timer?**
+Open **Clock** in the app drawer, or type something like "timer 5" in search. There's also a Clock page:
+long-press an empty spot on home and pick a ready-made page. A running timer shows in your
+notifications, with Pause and +1 min.
+
+**Why does it ask about alarms and reminders?**
+Android only lets an app ring on the second while your phone sleeps if you allow it. Without it, a long
+timer can be a little late.
+
+**Can I keep using my own clock app?**
+Yes: turn off **Built-in timers** in Settings › Home screen › More. Alarms are always set in your clock app.
+
 ## App drawer and search
 
 **How do I open the app drawer?**
@@ -177,6 +206,10 @@ Apps, contacts (if you turn that on), settings, app shortcuts, your pages, and s
 12*7. It also runs short commands like "timer 5", "alarm 7:30" or "call mom".
 
 {% include clip.html folder="/a-home-app/clips/" name="search" alt="Tapping the search bar and typing timer 5 offers to start a 5 minute timer" %}
+
+**What's the kaxsa apps group?**
+Calendar, Clock, Books and Podcasts are parts of a home app that open like apps of their own. They can go
+on home, in the dock and in folders, and you can hide them or move the group like any category. Books needs Pro.
 
 **How do I hide an app?**
 In the drawer, tap **Select**, pick the apps, then tap **Hide** (Pro). Hidden apps still show up in
