@@ -54,12 +54,13 @@ It has no accounts, no ads, no analytics and no servers of its own. Everything i
   a copy of their contact photo, on the phone so the tile or card can call or message them. It never reads
   your other contacts. Calling straight from the tile uses Android's phone permission, asked for the
   first time; without it, your phone app opens with the number filled in.
-- **Timers and scenes (optional):** timer tiles ask your clock app to start a timer. Scenes (such as
+- **Timers and scenes (optional):** timers and the stopwatch are kept only on the phone, in no backup.
+  Alarms go to your clock app, and so do timers if you prefer. Scenes (such as
   Bedtime) turn Do Not Disturb on and off and change the media volume; Do Not Disturb needs Android's
   "Do Not Disturb access", asked for the first time. a home app remembers only what a scene changed,
   so it can put it back.
-- **Routines on the Your area page (optional):** things you enter yourself, such as trash day or
-  rent, and when they repeat. Stored only on the phone and in your backups. If you turn on a
+- **Tasks and routines (optional):** things to do that you enter yourself, such as a phone call,
+  trash day or rent, when they're due or repeat, and when you ticked them off (for 30 days). Stored only on the phone and in your backups. If you turn on a
   reminder, a home app shows a notification at the time you pick (or before sunset at your weather
   place, worked out on the phone), the day before or the same day, using Android's notification
   permission, asked for the first time.
