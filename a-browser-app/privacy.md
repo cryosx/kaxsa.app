@@ -6,7 +6,7 @@ permalink: /a-browser-app/privacy/
 
 # a browser app privacy policy
 
-*Effective: December 30, 2026*
+*Effective: December 31, 2026*
 
 a browser app is a web browser for Android, published by Kaxsa, a registered trade name in Hawaii ("kaxsa", "we").
 It's built on GeckoView, Firefox's engine, with an ad blocker of our own. It has no accounts, no ads, no analytics and no servers of its own. We never receive what you browse, type or save.
@@ -124,6 +124,8 @@ described:
 - **Google Translate (optional):** when you choose Google Translate on the reader's text, the text is
   handed to the Google Translate app on your phone, and from there to Google. Google's privacy
   policy applies.
+- **Find Similar (optional):** when you hold a picture and tap Find Similar, its web address is sent to
+  Google Lens, which opens in a new tab. Google's privacy policy applies.
 - **a browser app Plus:** buying Plus goes through Google Play, which handles the payment under
   Google's privacy policy. The browser asks Google Play only whether Plus is owned; we receive no
   payment details.
