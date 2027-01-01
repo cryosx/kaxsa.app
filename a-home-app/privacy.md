@@ -153,9 +153,10 @@ a home app only connects to the services you choose for your news feed, and to G
   sent to Bluesky's public service, to mastodon.social and to Apple's podcast directory
   (itunes.apple.com) to find matching people, feeds, hashtags and podcasts, and is checked as a
   YouTube channel and a Pinterest profile name on youtube.com and pinterest.com. The results'
-  pictures are loaded from those services. Opening "Popular
-  Bluesky feeds" or "Trending on Mastodon" loads those lists the same way. Nothing is sent until you
-  type or open a list.
+  pictures are loaded from those services. Opening the "People & sites" tab there loads what's
+  popular on Bluesky and trending on Mastodon the same way. Holding a topic or daily pick loads its
+  latest stories from where it comes from, as adding it would. Nothing is sent until you type, open
+  that tab or hold a topic. A link you copied is read only when you tap to paste it.
 - **Podcasts:** a podcast you add is read from its own feed, like any feed. Tapping an episode
   hands its audio to an app on your phone that plays it; a home app doesn't play or keep it.
 - **Google Play:** purchases of a home app Pro are handled by Google Play. a home app gets only whether you
