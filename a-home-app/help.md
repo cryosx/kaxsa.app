@@ -38,13 +38,13 @@ list, music, photos and more). You can also drop one app onto another to make a 
 **How do I move between pages?**
 Swipe left or right, like turning pages.
 
-<img class="clip" src="/a-home-app/clips/pages.webp" alt="Swiping left and right moves between home, the Weather page and the Music page" width="300" height="674" loading="lazy">
+{% include clip.html folder="/a-home-app/clips/" name="pages" alt="Swiping left and right moves between home, the Weather page and Tonight’s sky" %}
 
 **What do the page dots do?**
 Slide along them to jump across pages, tap them to go back to the home page, or hold them to edit
 your pages. Double and triple taps can also run an action of your choice (Settings › Page dots row).
 
-<img class="clip" src="/a-home-app/clips/dots.webp" alt="Sliding along the page dots jumps across pages, a tap returns home, and holding opens Edit Pages" width="300" height="674" loading="lazy">
+{% include clip.html folder="/a-home-app/clips/" name="dots" alt="Sliding along the page dots jumps across pages, and a tap on them returns home" %}
 
 **What's in an app's long-press menu?**
 Remove, Name & Icon and App Info at the top, the app's own shortcuts (like Compose in Gmail), its
@@ -61,17 +61,19 @@ Long-press the page dots (or pinch in on home) to open Edit Pages. Swipe to the 
 use the buttons on it to move it left or right, remove it or open its menu. You can also hold a
 page in the strip at the bottom and slide it to a new place.
 
+{% include clip.html folder="/a-home-app/clips/" name="pinch" alt="Pinching in on home opens Edit Pages with every page" %}
+
 **How do I change how a page looks?**
 Tap the ⋯ button by the page dots. **Look** has the page's background, colors and picture,
 **Layout** its grid size and where it sits, and **More** the rest. The home page also has **Dock**.
 
-<img class="clip" src="/a-home-app/clips/pagesheet.webp" alt="Tapping the page's ⋯ button opens its sheet, with tabs for its look, its layout and the dock" width="300" height="674" loading="lazy">
+{% include clip.html folder="/a-home-app/clips/" name="pagesheet" alt="Tapping the page’s ⋯ button opens its sheet, and picking a color changes the page" %}
 
 **What are the pages above and below home?**
 Any page can sit above or below the home page instead of beside it: open its ⋯ menu, tap
 **Layout**, and pick Above home or Below home (Pro). Then swipe down or up on home to reach it.
 
-<img class="clip" src="/a-home-app/clips/abovebelow.webp" alt="Swiping down from home shows the Music page above it, and swiping up twice goes back and on to the shopping list below" width="300" height="674" loading="lazy">
+{% include clip.html folder="/a-home-app/clips/" name="abovebelow" alt="Swiping down from home shows the Music page above it, and swiping up shows the shopping list below" %}
 
 **How do I change the dock and search bar?**
 Open the home page's ⋯ menu and tap **Dock**. You can show either one, put the search bar
@@ -105,13 +107,13 @@ flashlight, timers, apps, people to call and more. Long-press an empty spot on h
 **Panels** to make one, then give it a gesture, like a swipe from a corner. There's also a Panels
 page. Making panels is part of Pro.
 
-<img class="clip" src="/a-home-app/clips/panel.webp" alt="Swiping from the top left corner opens a panel; a tap turns on the flashlight and another pauses the song" width="300" height="674" loading="lazy">
+{% include clip.html folder="/a-home-app/clips/" name="panel" alt="Tapping the gesture bar in the Clock app opens a panel over it, where a tap turns on the flashlight" %}
 
 **How do I change what gestures do?**
 Settings › Gestures: swipe down, the screen corners and two-finger gestures. Taps on the page dots
 are in Settings › Page dots row. Long-press an app for its own flick up and double tap.
 
-<img class="clip" src="/a-home-app/clips/corner.webp" alt="Swiping in from the top right corner opens a petal in the corner, then quick settings" width="300" height="674" loading="lazy">
+{% include clip.html folder="/a-home-app/clips/" name="corner" alt="A swipe from the top left corner turns on the flashlight, then a double tap on the page dots opens the shopping list" %}
 
 **Can I use the gesture handle in other apps?**
 Yes: in Settings › Gestures, tap **Tap the handle in any app** and pick what it does (Pro). Android then
@@ -131,7 +133,7 @@ Device admin is on. Turn it off in Settings › Privacy › **Lock screen**, the
 Yes: in Settings › Gestures › Swipes, set **Slide on the search bar** or **Slide on the dock** to
 Volume or Brightness (Pro). Then slide a finger along it.
 
-<img class="clip" src="/a-home-app/clips/dockslide.webp" alt="Sliding along the dock turns it into a volume slider" width="300" height="674" loading="lazy">
+{% include clip.html folder="/a-home-app/clips/" name="dockslide" alt="Sliding along the dock turns it into a volume slider" %}
 
 ## Podcasts
 
@@ -174,7 +176,7 @@ top of the drawer.
 Apps, contacts (if you turn that on), settings, app shortcuts, your pages, and sums like
 12*7. It also runs short commands like "timer 5", "alarm 7:30" or "call mom".
 
-<img class="clip" src="/a-home-app/clips/search.webp" alt="Swiping up opens the app drawer; tapping its search button and typing timer 5 offers to start a 5 minute timer" width="300" height="674" loading="lazy">
+{% include clip.html folder="/a-home-app/clips/" name="search" alt="Tapping the search bar and typing timer 5 offers to start a 5 minute timer" %}
 
 **How do I hide an app?**
 In the drawer, tap **Select**, pick the apps, then tap **Hide** (Pro). Hidden apps still show up in
@@ -193,6 +195,8 @@ and nothing is sent anywhere. See the
 On Android 15 and newer, set up Private Space in Android's Settings. Its apps then appear under the
 Private tab in the app drawer. Tap **Private Home** there to give them a home screen of their own.
 
+{% include clip.html folder="/a-home-app/clips/" name="private" alt="Tapping the gesture bar opens the private home, and its Lock button returns to the regular one" %}
+
 ## Pro and backups
 
 **What does Pro include, and is there a trial?**
@@ -205,3 +209,22 @@ Sign in to the same Google account, then open Settings › Pro and tap Restore P
 **How do I move my home screen to a new phone?**
 Android's own backup brings your layout and settings back when you set up the new phone. With
 Pro you can also save a backup file in Settings › Backup & restore.
+
+<script>
+// Clips play while they're in sight. A tap pauses one. Phones that ask for less motion get controls instead.
+const clips = document.querySelectorAll('video.clip');
+if (matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) {
+  clips.forEach(v => v.controls = true);
+} else {
+  const seen = new IntersectionObserver(list => list.forEach(e => {
+    if (!e.isIntersecting) e.target.pause();
+    else if (!e.target.dataset.paused) e.target.play().catch(() => {});
+  }), { threshold: 0.4 });
+  clips.forEach(v => {
+    v.addEventListener('click', () => {
+      if (v.paused) { delete v.dataset.paused; v.play(); } else { v.dataset.paused = '1'; v.pause(); }
+    });
+    seen.observe(v);
+  });
+}
+</script>
