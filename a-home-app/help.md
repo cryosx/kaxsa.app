@@ -113,6 +113,12 @@ are in Settings › Page dots row. Long-press an app for its own flick up and do
 
 <img class="clip" src="/a-home-app/clips/corner.webp" alt="Swiping in from the top right corner opens a petal in the corner, then quick settings" width="300" height="674" loading="lazy">
 
+**Can I use the gesture handle in other apps?**
+Yes: in Settings › Gestures, tap **Tap the handle in any app** and pick what it does (Pro). Android then
+asks you to allow "Display over other apps". It's used for an invisible strip on the handle that feels
+your tap; it can't see what's in other apps. Android's Settings and some banking apps block it, and it
+needs gesture navigation.
+
 **Can I double-tap to lock my phone?**
 Yes: in Settings › Gestures, tap **Double-tap an empty spot**, then **Phone**, then **Lock screen**
 (Pro). Android asks you to turn on device admin first. a home app can only lock the screen with it,
@@ -139,6 +145,20 @@ Your place is kept.
 
 **Does it keep playing with the screen off?**
 Yes, and in other apps too. The controls are in the notification panel and on the lock screen.
+
+## Calendar
+
+**How do I open the calendar?**
+Tap the date on a clock, or a day or event in a calendar page or widget. It shows the calendars of the
+accounts already on your phone, so there's nothing to sign in to.
+
+**How do I get reminders from it?**
+In the calendar, open its calendars list and turn on **Reminders**. Then turn them off in your other
+calendar app, so each one doesn't come twice.
+
+**Can I keep using my own calendar app?**
+Yes: turn off **Built-in calendar** in Settings › Home screen › More. Days and events then open in your
+calendar app.
 
 ## App drawer and search
 

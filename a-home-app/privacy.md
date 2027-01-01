@@ -6,7 +6,7 @@ permalink: /a-home-app/privacy/
 
 # a home app privacy policy
 
-*Effective: December 31, 2026*
+*Effective: January 1, 2027*
 
 a home app is a home-screen launcher for Android, published by Kaxsa, a registered trade name in Hawaii ("kaxsa", "we").
 It has no accounts, no ads, no analytics and no servers of its own. Everything it learns about you stays on your phone.
@@ -20,7 +20,15 @@ It has no accounts, no ads, no analytics and no servers of its own. Everything i
   stories you open are also kept as a History list for 30 days, alongside any you save for later;
   you can remove them or clear the list at any time.
 - **Calendar (optional):** if you turn on "Show next calendar event", a home app reads your upcoming
-  events to show the next one at the top of the feed. Events aren't stored or sent anywhere.
+  events to show the next one at the top of the feed. The calendar pages and widgets, and the app's own
+  calendar, show the events of the accounts on your phone once you allow calendar access. Adding,
+  changing or deleting an event, or answering an invitation, changes your phone's calendar, and the
+  calendar's own account (such as Google) syncs it and tells any guests, as with any calendar app.
+  a home app doesn't keep your events or send them anywhere itself. Its reminders, if you turn them on,
+  are worked out on the phone.
+- **Display over other apps (optional):** if you set an action for tapping the gesture handle in any
+  app, a home app uses this Android permission for an invisible strip on the handle, to notice the
+  tap, and to show your panels over the app you're in. It can't see what's in other apps.
 - **Contacts (optional):** if you turn on Contacts under Settings → App drawer → "Search also
   finds", a home app looks up contacts whose name matches what you type in the app drawer's search,
   to show them with call and message buttons. Contacts are read on the phone only; they aren't
