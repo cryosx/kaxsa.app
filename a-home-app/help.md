@@ -127,6 +127,19 @@ Volume or Brightness (Pro). Then slide a finger along it.
 
 <img class="clip" src="/a-home-app/clips/dockslide.webp" alt="Sliding along the dock turns it into a volume slider" width="300" height="674" loading="lazy">
 
+## Podcasts
+
+**How do I add a podcast?**
+Swipe to the news feed, tap Feed sources, then Add, and search for the show by name or paste its
+link. New episodes show up in your feed.
+
+**How do I close the player?**
+Pull the small bar down, or tap the X: it's on the bar while paused, and always on the larger player.
+Your place is kept.
+
+**Does it keep playing with the screen off?**
+Yes, and in other apps too. The controls are in the notification panel and on the lock screen.
+
 ## App drawer and search
 
 **How do I open the app drawer?**
