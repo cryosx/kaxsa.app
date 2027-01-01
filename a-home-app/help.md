@@ -21,7 +21,8 @@ Tap the search button at the top of Settings and type what you want in your own 
 
 **Is there a quick tour?**
 Yes: **Worth knowing** shows what this launcher does that others don't, in short clips, main features
-first and then the hidden ones. It opens once on a new install, and it's in Settings › About after that.
+first and then the hidden ones. It opens once on a new install, and it's in Settings › About after that. For one page or part at a time, tap the **?** in its menu, or open
+**How it works** in Settings › About.
 
 **How do I go back to my old launcher?**
 In Android's Settings, open Apps › Default apps › Home app and pick it. Your layout in a home
@@ -86,7 +87,8 @@ Settings › Home screen.
 
 **How do I change the clock?**
 Long-press it. Its menu shows every clock style as it looks, with the font and time format. You can
-add as many clocks as you like, each with its own style. Most styles are part of Pro.
+add as many clocks as you like, each with its own style. Most styles are part of Pro. A tap on the
+time opens the Clock page and a tap on the date your calendar; **Taps** in the same menu changes that.
 
 **Can I change the app's colors?**
 They follow your wallpaper. To pick your own, turn on **Use Your Own Colors** in Settings › Colors.
