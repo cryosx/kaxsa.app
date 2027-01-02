@@ -191,6 +191,24 @@ timer can be a little late.
 **Can I keep using my own clock app?**
 Yes: turn off **Built-in timers** in Settings › Home screen › More. Alarms are always set in your clock app.
 
+## Boards, scrapbook and calculator
+
+**What is a board?**
+A home screen you lay out freely instead of on a grid. Hold an empty spot on home, tap **Ready-made**,
+then **Poster board**. Hold an empty spot on it to add widgets, apps, photos or notes. Hold anything to
+move it, and pull a widget's corner to resize it.
+
+**Can I have more than one?**
+Yes, up to 12. Pinch two fingers together on a board to see them all. **This Board…** in the page's ⋯
+menu sets a board's look, and a time when it comes up by itself, such as Work from 9 to 5.
+
+**Where do the scrapbook's photos come from?**
+From the folders you pick under **Photo Sources** in its ⋯ menu. Everything in it stays on your phone.
+
+**Where's the calculator?**
+Open **Calculator** in the app drawer, or add the **Calculate** page. Its exchange rates come from the
+European Central Bank, for the last working day.
+
 ## App drawer and search
 
 **How do I open the app drawer?**
