@@ -59,6 +59,9 @@ It has no accounts, no ads, no analytics and no servers of its own. Everything i
   Bedtime) turn Do Not Disturb on and off and change the media volume; Do Not Disturb needs Android's
   "Do Not Disturb access", asked for the first time. a home app remembers only what a scene changed,
   so it can put it back.
+- **Scrapbook and poster boards (optional):** while the Scrapbook page is on your home screen, the app notes each
+  day's weather, the song played most (only with notification access) and the tasks you finished, beside any line you
+  write. Photos pinned to a board are copied into the app. All of it stays on your phone and in your own backups.
 - **Tasks and routines (optional):** things to do that you enter yourself, such as a phone call,
   trash day or rent, when they're due or repeat, and when you ticked them off (for 30 days). Stored only on the phone and in your backups. If you turn on a
   reminder, a home app shows a notification at the time you pick (or before sunset at your weather
@@ -140,6 +143,8 @@ a home app only connects to the services you choose for your news feed, and to G
   and call from Wikimedia Commons (the call only when you tap it); and events from this date in history from Wikipedia; and the science fact's photo from Wikimedia Commons, each loaded from that organization's public service. The moon phase, the joke, the puzzles (sudoku, Shadows, Daily Path, Hive and Picture puzzle), the science fact itself, the
   poem and the book reading of the day are bundled with the app or worked out on your phone, and need
   no connection.
+- **Currency rates (optional):** while Money is open on the Calculate page, the day's exchange rates are
+  loaded from the European Central Bank's public file. What you convert isn't sent.
 - **Books (optional):** the Books page loads Project Gutenberg's list of popular books and, when you
   search, sends what you type to Project Gutenberg's catalog. A book you open is downloaded from
   gutenberg.org and kept on your phone, along with your library and your place in each book, and
